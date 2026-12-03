@@ -1,6 +1,6 @@
 {
- "aggiornato": "21 novembre 2026",
- "ultimaSessione": "20 novembre 2026",
+ "aggiornato": "3 dicembre 2026",
+ "ultimaSessione": "2 dicembre 2026",
  "scadenza": {
   "giorni": 28,
   "testo": "giorni di gioco per rispondere all'offerta di Strahd",
@@ -25,7 +25,11 @@
   },
   {
    "titolo": "In città",
-   "testo": "Il gruppo ha fatto amicizia con Padre Lucian, a cui sono state rubate le ossa di Sant'Andral, e si è offerto di cercarle. Alla Torre Arcana ha commerciato con Xaroth e ha accettato la missione del Magister Victor: scortarlo sull'Isola Fantasma al centro del lago Zarovich. Al Bacio della Strega ha conosciuto Nikolay e Surath, e Hanzo si è battuto con Boris. Dalla bacheca il gruppo ha raccolto altre missioni da mercenario."
+   "testo": "Il gruppo ha fatto amicizia con Padre Lucian, a cui sono state rubate le ossa di Sant'Andral, e si è offerto di cercarle. Alla Torre Arcana ha commerciato con Xaroth e ha accettato la missione del Magister Victor: scortarlo sull'Isola Fantasma al centro del lago Zarovich. Al Bacio della Strega ha conosciuto Nikolay e Suthar, e Hanzo si è battuto con Boris. Dalla bacheca il gruppo ha raccolto altre missioni da mercenario."
+  },
+  {
+   "titolo": "L'Isola Fantasma e l'offerta di Strahd",
+   "testo": "Il gruppo ha scortato il Magister Victor sull'Isola Fantasma del lago Zarovich. Sotto l'isola ha trovato un tempio netherese con cerchi di teletrasporto ancora attivi per Vallaki e Barovia, ha distrutto un golem di cristallo e i guardiani di un'oasi illuminata dal sole. Nello studio dell'arcanista ha trovato due pozioni di cura suprema, una pergamena di Tempesta di fulmini e un frammento d'ambra che mostra un tempio nella neve. All'uscita Strahd ha rivelato che Victor è figlio del barone, ha regalato al gruppo la testa di Thomas il fabbro e ha offerto l'uscita da Barovia in cambio delle teste di Van Richten, del barone e di Padre Lucian. Il gruppo, diviso, ha deciso di parlare prima con Van Richten."
   }
  ],
  "momenti": [
@@ -82,7 +86,7 @@
   [
    "Prima del 20/11",
    "Missioni accettate a Vallaki",
-   "Ossa di Sant'Andral, Isola Fantasma, Surath, bacheca"
+   "Ossa di Sant'Andral, Isola Fantasma, Suthar, bacheca"
   ],
   [
    "20/11",
@@ -113,6 +117,36 @@
    "20/11",
    "Merrits rivela il suo vero nome, Feuni Floris",
    "Kian è il suo tutore"
+  ],
+  [
+   "2/12",
+   "Il gruppo compra casa nel quartiere mercantile di Vallaki",
+   "Forgia, banco da orefice e laboratorio alchemico commissionati"
+  ],
+  [
+   "2/12",
+   "Suthar guarito dalla maledizione vistana",
+   "Ora è un alleato"
+  ],
+  [
+   "2/12",
+   "Meredit crea un Cavaliere della Morte con le ossa",
+   "Haidar muore; il gruppo fugge"
+  ],
+  [
+   "2/12",
+   "L'occhio di Vaelen si rigenera",
+   "Il suo corpo era stato maciullato"
+  ],
+  [
+   "2/12",
+   "Documenti con i bersagli da colpire a Vallaki",
+   "Il gruppo dovrà difendere la città"
+  ],
+  [
+   "2/12",
+   "La bambina scomparsa è stata uccisa da un pescatore",
+   "Il pescatore consegnato ai Vistani, che offrono aiuto"
   ]
  ],
  "persone": [
@@ -162,19 +196,31 @@
    "Padre Lucian Petrovich",
    "Sacerdote della chiesa di Sant'Andral a Vallaki",
    "Alleato",
-   "Amico; il gruppo cerca per lui le ossa del Santo in cambio di informazioni. Strahd vuole la sua testa"
+   "Amico; il gruppo cerca per lui le ossa del Santo in cambio di informazioni. Strahd vuole la sua testa. Ha celebrato con il gruppo il funerale di Haidar"
   ],
   [
    "Magister Victor Vallakovich",
    "Mago della Torre Arcana, figlio del barone",
    "Alleato",
-   "Committente dell'Isola Fantasma: ha pagato 4.500 mo e comprato una pozione suprema"
+   "Committente dell'Isola Fantasma: ha pagato 4.500 mo e comprato una pozione suprema. Il gruppo lo ha avvisato dei documenti con i bersagli a Vallaki"
   ],
   [
    "Urwin Martikov",
    "Locandiere della Blue Water Inn, dove alloggia il gruppo",
    "Alleato",
    "Ha raccontato al gruppo com'è la vita a Vallaki"
+  ],
+  [
+   "Suthar",
+   "Mercenario mezzorco del Bacio della Strega",
+   "Alleato",
+   "Il gruppo lo ha guarito da una maledizione vistana; ora è un alleato"
+  ],
+  [
+   "Genitori della bambina scomparsa",
+   "Vistani accampati fuori Vallaki",
+   "Alleato",
+   "Il gruppo ha scoperto cosa è successo alla figlia e ha consegnato loro il pescatore; i Vistani hanno invitato il gruppo per aiutarlo"
   ],
   [
    "Madame Eva",
@@ -201,12 +247,6 @@
    "Ha sconfitto Hanzo, che si è guadagnato un po' di rispetto"
   ],
   [
-   "Surath",
-   "Mezzorco del Bacio della Strega",
-   "Neutrale",
-   "Offre 1.500 mo e aiuto futuro se il gruppo gli toglie una maledizione"
-  ],
-  [
    "Xaroth",
    "Mago (Nothic) della Torre Arcana",
    "Neutrale",
@@ -222,13 +262,19 @@
    "Barone Vargas Vallakovich",
    "Borgomastro di Vallaki",
    "Ambiguo",
-   "Il gruppo è stato arrestato e poi liberato in città. Strahd vuole la sua testa"
+   "Il gruppo è stato arrestato e poi liberato in città. Strahd vuole la sua testa. Difficilmente ascolterà gli avvertimenti del gruppo"
   ],
   [
    "Volenta Popofsky",
    "Consorte di Strahd",
    "Ambiguo",
    "Non ha rispettato l'ospitalità verso il gruppo; Strahd l'ha punita"
+  ],
+  [
+   "Signore del lago",
+   "Entità del lago Zarovich",
+   "Ambiguo",
+   "Il pescatore ha ucciso la bambina per avere la sua benedizione, ma non ha ricevuto risposta"
   ],
   [
    "Strahd von Zarovich",
@@ -274,105 +320,104 @@
   ],
   [
    "Meredit",
-   "Ladra delle ossa di Sant'Andral",
+   "Negromante, ha rubato le ossa di Sant'Andral",
    "Ostile",
-   "Da trovare; probabilmente alleata di Strahd"
+   "Con le ossa ha creato un Cavaliere della Morte. Si è infuriata quando il gruppo ha parlato troppo liberamente del Conte e ha colpito Haidar con un Raggio di morte"
   ],
   [
    "Guardiani dell'isola",
    "Golem e Magen del tempio netherese",
    "Ostile",
    "Distrutti il 20/11"
+  ],
+  [
+   "Cavaliere della Morte",
+   "Creato da Meredit con le ossa di Sant'Andral",
+   "Ostile",
+   "Ha ucciso Haidar e ferito tutto il gruppo con una sola mossa"
+  ],
+  [
+   "Il pescatore",
+   "Abitante dei dintorni del lago",
+   "Ostile",
+   "Ha rapito e affogato la bambina; il gruppo lo ha consegnato ai Vistani"
   ]
  ],
  "ultima": {
-  "intro": "Il gruppo ha scortato il Magister Victor sull'Isola Fantasma e ha trovato un tempio netherese. All'uscita ha incontrato Strahd, che gli ha fatto un'offerta. Ora il gruppo è tornato a Vallaki, stanco, e deve decidere cosa rispondere.",
+  "intro": "Il gruppo ha comprato casa a Vallaki e ha guarito Suthar. Poi è partito per cercare le ossa di Sant'Andral e la bambina scomparsa. Nella Foresta di Svalich ha trovato Meredit e il suo Cavaliere della Morte: **Haidar è morto** e il gruppo è fuggito. Ora tocca al gruppo difendere Vallaki.",
   "capitoli": [
    {
-    "titolo": "Verso l'isola",
-    "testo": "Il gruppo ha camminato sull'acqua del lago Zarovich e ha ucciso due serpenti di lago: zanne e altre parti potrebbero servire come componenti. Un banco di nebbia copriva il centro del lago. Victor ha capito che era un'illusione creata con un rituale e il gruppo l'ha dissolta. L'isola era silenziosa e la struttura di pietra sembrava più antica di Strahd, oltre 700 anni."
-   },
-   {
-    "titolo": "Il tempio e i cerchi di teletrasporto",
-    "testo": "Nella navata Victor ha scoperto un'illusione che nascondeva una botola di metallo. Il gruppo ne ha spezzato i cardini e l'ha gettata in acqua. Sotto c'era una grotta con un mosaico: il Signore del Mattino (con un drago d'oro come campione), la Madre Notte e due dèi dimenticati intorno a un albero spoglio. Quattro obelischi portano i nomi Barovia, Vallaki, Berez e Krezk. Sotto ognuno c'è un cerchio di teletrasporto: **quelli per Vallaki e Barovia funzionano**, quelli per Berez e Krezk sono distrutti."
-   },
-   {
-    "titolo": "Il golem di cristallo",
-    "testo": "Un corridoio incantato ha teletrasportato due personaggi più avanti e il gruppo si è diviso per un po'. Nella sala successiva un grande cristallo proiettava una mappa della Barovia di prima di Strahd. Lanciare un sasso ha fatto scattare una trappola: dal cristallo è uscito un golem di 3 metri che rifletteva gli incantesimi a bersaglio singolo. Il gruppo l'ha battuto con incantesimi ad area. Dentro c'era un **cristallo della memoria**, che proietta i ricordi con la luce: Victor lo studierà e poi lo darà al gruppo."
-   },
-   {
-    "titolo": "L'oasi e i guardiani",
-    "testo": "Una sala con cielo azzurro e luce del sole permanente, un laghetto e alberi da frutto. Secondo Victor era un'abitazione protetta, dove nessun vampiro può entrare senza invito. Due golem guardiani e un Magen (un costrutto mago con fulmini e martello delle tempeste) hanno attaccato. Victor e Kian sono andati a terra, ma il gruppo li ha rialzati e ha vinto."
-   },
-   {
-    "titolo": "Lo studio dell'arcanista",
-    "testo": "Il diario, scritto in Loross, racconta di esuli di Netheril, i Custodi della Sapienza Proibita, fedeli al Signore dei Segreti. Avevano trovato un potere antichissimo e malvagio e l'hanno sigillato in un tempio impossibile da raggiungere. Dopo la lettura è comparso un **frammento d'ambra spezzato**. Chi lo tocca vede un tempio coperto di neve e un altro frammento in una fortezza abbandonata ma ancora in piedi.",
+    "titolo": "Una casa a Vallaki",
+    "testo": "Il gruppo ha comprato una casa a Vallaki, nel quartiere mercantile, e ha commissionato alcuni lavori.",
     "lista": [
-     "Due **pozioni di cura suprema** (10d4+20)",
-     "Una **pergamena di Tempesta di fulmini** (5° livello)",
-     "Tre quadri sull'impero di Netheril (\"La gloria\", \"La caduta\", \"I nostri peggiori nemici\"), da circa 100 mo l'uno",
-     "Il diario in Loross"
+     "Una forgia",
+     "Un banco da lavoro da orefice",
+     "Un piccolo laboratorio alchemico"
     ]
    },
    {
-    "titolo": "Strahd",
-    "testo": "Fuori, la nebbia era tornata, questa volta simile a quella mortale di Barovia. Strahd è arrivato camminando sul lago. Ha addormentato Victor chiamandolo \"figlio del barone\" e si è presentato a chi non lo conosceva ancora. Ha lasciato al gruppo una scatola con dentro la **testa del fabbro** che lo aveva denunciato. Poi ha fatto la sua offerta. Ha detto che Ireena deve essere sua \"a prescindere dai suoi sentimenti\", di aver punito Volenta per non aver rispettato l'ospitalità, e che le sue consorti ora sono fuori dal castello.",
-    "lista": [
-     "Portargli **tre teste: Van Richten, il barone Vargas Vallakovich e Padre Lucian**",
-     "Lasciarle fuori Vallaki prima della Festa del Sole Ardente, entro il 30° giorno del calendario",
-     "In cambio, dopo la festa, Strahd porterà il gruppo fuori da Barovia",
-     "Scadenza: 28 giorni di gioco dal 20/11"
-    ]
+    "titolo": "Suthar",
+    "testo": "Il gruppo ha guarito Suthar, un mercenario colpito da una maledizione vistana. **Ora Suthar è un alleato.**"
    },
    {
-    "titolo": "Il ritorno",
-    "testo": "Victor al risveglio crede di essere inciampato. Il gruppo è tornato a Vallaki con un giorno di viaggio e un riposo lungo.",
-    "lista": [
-     "Victor ha pagato **4.500 mo** in tutto, per la missione, il rischio in più e il prestito della pergamena: 750 mo a testa",
-     "Victor ha comprato una pozione suprema per **900 mo** (150 mo a testa); l'altra resta al tank",
-     "La pergamena resta in prestito a Victor",
-     "La mezza armatura adattata è stata ritirata pagando 60 mo"
-    ]
+    "titolo": "I genitori della bambina",
+    "testo": "Il gruppo è partito per due missioni: trovare le ossa rubate di Sant'Andral e la bambina scomparsa. Fuori città ha parlato con i genitori della bambina e ha capito subito che erano Vistani: non potendo entrare a Vallaki, le ricerche della figlia erano andate a rilento."
    },
    {
-    "titolo": "Il gruppo diviso",
-    "testo": "Alcuni personaggi vogliono accettare per uscire da Barovia. Il chierico si rifiuta di uccidere innocenti come Padre Lucian. Il master consiglia di decidere fuori dal gioco il tono della campagna, se buono o cattivo, perché dividere il gruppo renderebbe le sessioni noiose. Messo alle strette, Merrits ha rivelato il suo vero nome, **Feuni Floris**, e ha presentato Kian come suo tutore. Per ora l'offerta non è accettata: prima si va a parlare con Van Richten. Dopo la sessione il gruppo è salito di livello."
+    "titolo": "Nella Foresta di Svalich",
+    "testo": "A sud, nella Foresta di Svalich, il gruppo ha seguito le tracce di una donna a cavallo. Ha evitato un branco di lupi e un mannaro. Più avanti ha incontrato un'orda di non morti e l'ha aggirata grazie alla furtività, fino a trovare una caverna."
+   },
+   {
+    "titolo": "Meredit e il Cavaliere della Morte",
+    "testo": "Nella caverna Meredit, una donna bellissima, stava al centro di un oscuro rituale di negromanzia. Con le ossa e altri materiali aveva dato vita a un potente **Cavaliere della Morte**. Il gruppo ci ha parlato e l'ha fatta infuriare prendendosi troppe confidenze sul Conte. Quando Haidar ha quasi insultato Strahd, Meredit lo ha colpito in pieno petto con un Raggio di morte e lui è crollato a terra, morente. Meredit se n'è andata senza difficoltà, lasciando il gruppo al Cavaliere."
+   },
+   {
+    "titolo": "La fuga",
+    "testo": "Il Cavaliere della Morte con una sola mossa ha ferito tutto il gruppo e **ha ucciso Haidar**. Il gruppo è fuggito mentre Vaelen rallentava il Cavaliere. La mattina dopo il gruppo ha trovato il corpo di Vaelen maciullato, ma **il suo occhio si muoveva ancora e si stava rigenerando**. Ha trovato anche dei documenti con bersagli e luoghi da colpire a Vallaki."
+   },
+   {
+    "titolo": "La bambina",
+    "testo": "Il famiglio di Merrits ha trovato le tracce della bambina. Un pescatore l'aveva rapita e affogata nel lago per essere benedetto dal Signore del lago, che però non gli ha risposto. Il gruppo, inorridito, ha portato il pescatore ai Vistani, che lo hanno portato al loro accampamento. Per ringraziare, i Vistani hanno invitato il gruppo a raggiungerli per ricevere altro aiuto."
+   },
+   {
+    "titolo": "Ritorno a Vallaki",
+    "testo": "Il gruppo ha avvisato Victor dei documenti, ma difficilmente il barone ascolterà il gruppo o suo figlio. Toccherà al gruppo difendere Vallaki, trovando più alleati o più potere. Con Padre Lucian il gruppo ha celebrato il funerale di Haidar. Lo sconforto attanaglia il gruppo."
    }
   ]
  },
  "cosaFare": [
   {
-   "titolo": "Prima della prossima sessione",
-   "nota": "su WhatsApp",
+   "titolo": "Obiettivi del gruppo",
+   "nota": "dal master",
    "voci": [
-    "**Offerta di Strahd:** decidere la risposta. Scadenza: 28 giorni di gioco dal 20/11, entro il 30° giorno del calendario.",
-    "**Tono della campagna:** decidere fuori dal gioco se essere buoni o cattivi.",
-    "**Prossimo obiettivo:** sceglierlo.",
-    "**Dal master:** in arrivo il testo completo del diario e la descrizione del cristallo della memoria."
+    "**Salvare Vallaki:** difendere la città dagli attacchi indicati nei documenti trovati, ottenendo più alleati o più potere.",
+    "**Van Richten:** trovarlo e parlarci, prima di decidere sull'offerta di Strahd.",
+    "**Frammento d'ambra:** scoprire dove conduce, tra il tempio nella neve e la fortezza abbandonata.",
+    "**La Stella di Hanzo:** osservare la bizzarra stella.",
+    "**Il clan vistano:** andare a trovare i Vistani che hanno offerto aiuto.",
+    "**Alleati in città:** cercarne di nuovi a Vallaki."
    ]
   },
   {
    "titolo": "Missioni e piste",
    "voci": [
-    "**Van Richten:** trovarlo e parlarci, prima di decidere sull'offerta. È a Vallaki, ma nessuno sa che faccia abbia.",
-    "**Ossa di Sant'Andral:** trovare Meredit, che le ha rubate, e riportarle a Padre Lucian.",
+    "**Ossa di Sant'Andral:** Meredit le ha usate per creare il Cavaliere della Morte. Riportarle a Padre Lucian è ancora da fare.",
+    "**Offerta di Strahd:** è ancora senza risposta. Le teste richieste sono quelle di Van Richten, del barone e di Padre Lucian, da consegnare entro il 30° giorno del calendario.",
     "**Lupi mannari:** cacciarli nella foresta, 150 mo a testa. Nella Foresta di Svalich il nome di Emil Toranescu potrebbe evitare un loro attacco.",
-    "**Surath:** togliergli la maledizione, al Bacio della Strega. 1.500 mo e aiuto futuro.",
     "**Spedizione mineraria:** scoprire cosa è successo all'ultima spedizione e come è stata distrutta. 1.500 mo.",
-    "**Bambina scomparsa:** trovarla, fuori Vallaki. 500 mo.",
-    "**Frammenti d'ambra:** cercare il tempio nella neve e la fortezza abbandonata.",
     "**Patrina Velikovna:** aspettare che si faccia viva a Vallaki."
    ]
   },
   {
    "titolo": "Da ricordare",
    "voci": [
-    "**Victor:** farsi dare il cristallo della memoria e riavere la pergamena di Tempesta di fulmini.",
-    "**Victor e Strahd:** decidere se dirgli che è stato Strahd ad addormentarlo.",
-    "**Teletrasporto:** sull'isola i cerchi per Vallaki e Barovia funzionano.",
+    "**Haidar** è morto, ucciso dal Cavaliere della Morte. Il funerale è stato celebrato con Padre Lucian.",
+    "**Vaelen:** il suo occhio si sta rigenerando.",
+    "**Casa nel quartiere mercantile:** forgia, banco da orefice e laboratorio alchemico commissionati.",
+    "**Victor:** farsi dare il cristallo della memoria e riavere la pergamena di Tempesta di fulmini. Non sa che è stato Strahd ad addormentarlo.",
+    "**Teletrasporto:** sull'Isola Fantasma i cerchi per Vallaki e Barovia funzionano.",
     "**Teschio del drago d'argento:** è ancora nella chiesa del villaggio di Barovia.",
-    "**Acquisti:** la spada fiammeggiante del negozio della Torre costa 10.000 mo; sconto del 10% da verificare.",
-    "**Quadri di Netheril:** venderli (circa 100 mo l'uno) o tenerli."
+    "**Acquisti:** la spada fiammeggiante del negozio della Torre costa 10.000 mo; sconto del 10% da verificare."
    ]
   }
  ]
