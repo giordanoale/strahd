@@ -2,8 +2,8 @@
  "aggiornato": "5 dicembre 2026",
  "ultimaSessione": "4 dicembre 2026",
  "scadenza": {
-  "giorni": 28,
-  "testo": "giorni di gioco per rispondere all'offerta di Strahd",
+  "giorni": 21,
+  "testo": "giorni di gioco rimasti, su 28, per rispondere all'offerta di Strahd",
   "dal": "20/11"
  },
  "storia": [
