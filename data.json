@@ -1,6 +1,6 @@
 {
- "aggiornato": "3 dicembre 2026",
- "ultimaSessione": "2 dicembre 2026",
+ "aggiornato": "5 dicembre 2026",
+ "ultimaSessione": "4 dicembre 2026",
  "scadenza": {
   "giorni": 28,
   "testo": "giorni di gioco per rispondere all'offerta di Strahd",
@@ -30,6 +30,10 @@
   {
    "titolo": "L'Isola Fantasma e l'offerta di Strahd",
    "testo": "Il gruppo ha scortato il Magister Victor sull'Isola Fantasma del lago Zarovich. Sotto l'isola ha trovato un tempio netherese con cerchi di teletrasporto ancora attivi per Vallaki e Barovia, ha distrutto un golem di cristallo e i guardiani di un'oasi illuminata dal sole. Nello studio dell'arcanista ha trovato due pozioni di cura suprema, una pergamena di Tempesta di fulmini e un frammento d'ambra che mostra un tempio nella neve. All'uscita Strahd ha rivelato che Victor è figlio del barone, ha regalato al gruppo la testa di Thomas il fabbro e ha offerto l'uscita da Barovia in cambio delle teste di Van Richten, del barone e di Padre Lucian. Il gruppo, diviso, ha deciso di parlare prima con Van Richten."
+  },
+  {
+   "titolo": "Meredit e il Cavaliere della Morte",
+   "testo": "Il gruppo ha comprato casa nel quartiere mercantile di Vallaki e ha guarito Suthar da una maledizione vistana. Partito per cercare le ossa di Sant'Andral e la bambina scomparsa, nella Foresta di Svalich ha trovato la negromante Meredit, che con le ossa aveva creato un Cavaliere della Morte. Meredit ha colpito Haidar con un Raggio di morte e il Cavaliere lo ha ucciso; il gruppo è fuggito, mentre il corpo maciullato di Vaelen iniziava a rigenerarsi. Il gruppo ha scoperto che un pescatore aveva affogato la bambina e lo ha consegnato ai Vistani; ha trovato anche dei documenti con i bersagli da colpire a Vallaki. Tornato in città, ha avvisato Victor e ha celebrato con Padre Lucian il funerale di Haidar."
   }
  ],
  "momenti": [
@@ -147,6 +151,36 @@
    "2/12",
    "La bambina scomparsa è stata uccisa da un pescatore",
    "Il pescatore consegnato ai Vistani, che offrono aiuto"
+  ],
+  [
+   "4/12",
+   "La maschera di Haidar dà vita a Iskandar",
+   "Nuovo compagno, legato a Tharizdun; vuole uccidere il vampiro Kas"
+  ],
+  [
+   "4/12",
+   "La fortezza dell'Ordine del Drago d'Argento",
+   "Probabile meta del frammento d'ambra; il drago era Argynvost"
+  ],
+  [
+   "4/12",
+   "Dal telescopio della Torre, la stella si divide in tre",
+   "Un frammento nella Foresta di Svalich, a 2-3 giorni da Vallaki"
+  ],
+  [
+   "4/12",
+   "Patrina: il Tempio d'Ambra vuole essere riaperto",
+   "È il luogo più importante e più pericoloso della valle"
+  ],
+  [
+   "4/12",
+   "Il pescatore bruciato vivo dal clan di Luvash",
+   "Ricompensa di 600 mo per il gruppo"
+  ],
+  [
+   "4/12",
+   "Patrina stermina gli elfi del crepuscolo",
+   "Il gruppo finge di combatterla e diventa suo alleato; i Vistani lo cacciano"
   ]
  ],
  "persone": [
@@ -187,10 +221,10 @@
    "Ha dato al gruppo il suo femore, diventato un'arma"
   ],
   [
-   "Sottoposta di Van Richten",
-   "Nome non riportato",
+   "Ezmerelda d'Avenir",
+   "Vistana, allieva di Van Richten",
    "Alleato",
-   "Alleanza contro Strahd"
+   "Alleanza contro Strahd; cerca Van Richten. Entra di rado a Vallaki perché rischia la forca. Non era al campo di Luvash, a cui ha rubato un cavallo: il gruppo ha risarcito il clan con 100 mo"
   ],
   [
    "Padre Lucian Petrovich",
@@ -202,7 +236,7 @@
    "Magister Victor Vallakovich",
    "Mago della Torre Arcana, figlio del barone",
    "Alleato",
-   "Committente dell'Isola Fantasma: ha pagato 4.500 mo e comprato una pozione suprema. Il gruppo lo ha avvisato dei documenti con i bersagli a Vallaki"
+   "Committente dell'Isola Fantasma: ha pagato 4.500 mo e comprato una pozione suprema. Il gruppo lo ha avvisato dei documenti con i bersagli a Vallaki. Ha fatto usare il telescopio della Torre, ha rivelato il nome del drago Argynvost e può vendere una pergamena di quarto livello a 1.700 mo"
   ],
   [
    "Urwin Martikov",
@@ -214,19 +248,25 @@
    "Suthar",
    "Mercenario mezzorco del Bacio della Strega",
    "Alleato",
-   "Il gruppo lo ha guarito da una maledizione vistana; ora è un alleato"
+   "Il gruppo lo ha guarito da una maledizione vistana; ora è un alleato. Ha ripreso il suo spadone e ha parlato al gruppo della famiglia Wachter"
   ],
   [
-   "Genitori della bambina scomparsa",
+   "Genitori di Arabelle",
    "Vistani accampati fuori Vallaki",
    "Alleato",
-   "Il gruppo ha scoperto cosa è successo alla figlia e ha consegnato loro il pescatore; i Vistani hanno invitato il gruppo per aiutarlo"
+   "Il gruppo ha scoperto cosa è successo alla figlia e ha consegnato loro il pescatore, poi bruciato vivo al campo di Luvash"
+  ],
+  [
+   "Patrina Velikovna",
+   "Banshee nel corpo di una progenie vampirica, che si sta sgretolando",
+   "Alleato",
+   "Conosce i segreti della valle e del Tempio d'Ambra. Il gruppo l'ha aiutata a sterminare gli elfi del crepuscolo, il suo vecchio clan che la lapidò perché stava per sposare Strahd, fingendo di combatterla. Ha portato via suo fratello e una Vistana"
   ],
   [
    "Madame Eva",
    "Matrona dei Vistani",
    "Neutrale",
-   "Ha portato il gruppo nel Crocevia"
+   "Ha portato il gruppo nel Crocevia. Il gruppo ha usato una sua illusione per far ricadere la colpa dell'attacco al campo di Luvash sul suo clan"
   ],
   [
    "Van Richten",
@@ -253,10 +293,34 @@
    "Il gruppo ci ha parlato e commerciato; alcuni non si fidano"
   ],
   [
-   "Patrina Velikovna",
-   "Banshee liberata, ora in un nuovo corpo",
-   "Ambiguo",
-   "Conosce segreti su Strahd; cercherà il gruppo a Vallaki"
+   "Luvash",
+   "Capo del clan vistano stanziale a sud di Vallaki, ostile al clan di Madame Eva",
+   "Neutrale",
+   "Ha ricompensato il gruppo con 600 mo per il pescatore. Durante l'attacco all'alba, confuso da un incantesimo, ha ferito Arrigal. Poi il suo clan ha cacciato il gruppo dall'accampamento"
+  ],
+  [
+   "Arrigal",
+   "Vistano del clan di Luvash, armato di una frusta infuocata",
+   "Neutrale",
+   "Ferito alla schiena da Luvash durante l'attacco all'alba"
+  ],
+  [
+   "Un Vistano dalla barba blu",
+   "Membro del clan di Luvash",
+   "Neutrale",
+   "Ha bevuto con il gruppo alla festa e ha ricevuto le 100 mo per il cavallo rubato da Ezmerelda"
+  ],
+  [
+   "Arcimago della Torre Arcana",
+   "Capo della Torre Arcana di Vallaki",
+   "Neutrale",
+   "Ha ascoltato l'allarme sull'attacco a Vallaki, ma per ora non interverrà"
+  ],
+  [
+   "Elfi del crepuscolo",
+   "Il vecchio clan di Patrina, al campo di Luvash",
+   "Neutrale",
+   "Quasi tutti uccisi da Patrina; il fratello di Patrina è stato portato via da lei"
   ],
   [
    "Barone Vargas Vallakovich",
@@ -277,16 +341,22 @@
    "Il pescatore ha ucciso la bambina per avere la sua benedizione, ma non ha ricevuto risposta"
   ],
   [
+   "Lady Fiona Wachter",
+   "Capo della famiglia Wachter, nobili antichi e rivali del barone",
+   "Ambiguo",
+   "Non ancora incontrata. Si dice che sia alleata del Conte. Nella lista di Meredit il suo nome era senza la scritta «uccidi»"
+  ],
+  [
    "Strahd von Zarovich",
    "Il Conte, signore di Barovia",
    "Ostile",
-   "Ha ospitato il gruppo al castello. Il 20/11 ha offerto l'uscita da Barovia in cambio di tre teste"
+   "Ha ospitato il gruppo al castello. Il 20/11 ha offerto l'uscita da Barovia in cambio di tre teste. Patrina stava per sposarlo quando fu uccisa"
   ],
   [
    "Rahadin",
    "Ciambellano e boia di Strahd",
    "Ostile",
-   "Scheda del master"
+   "Secondo Patrina, per ordine di Strahd ha ucciso le donne e i bambini degli elfi del crepuscolo e ha tagliato le orecchie agli uomini"
   ],
   [
    "Ludmilla, Anastrasya, Escher",
@@ -340,48 +410,62 @@
    "Il pescatore",
    "Abitante dei dintorni del lago",
    "Ostile",
-   "Ha rapito e affogato la bambina; il gruppo lo ha consegnato ai Vistani"
+   "Ha rapito e affogato Arabelle; il gruppo lo ha consegnato ai Vistani, che lo hanno bruciato vivo durante la festa"
   ]
  ],
  "ultima": {
-  "intro": "Il gruppo ha comprato casa a Vallaki e ha guarito Suthar. Poi è partito per cercare le ossa di Sant'Andral e la bambina scomparsa. Nella Foresta di Svalich ha trovato Meredit e il suo Cavaliere della Morte: **Haidar è morto** e il gruppo è fuggito. Ora tocca al gruppo difendere Vallaki.",
+  "intro": "Dalla maschera di Haidar è nato **Iskandar**, un nuovo e inquietante compagno. Dopo un giorno di ricerche a Vallaki il gruppo ha scoperto dove si trovava la **fortezza dell'Ordine del Drago d'Argento** ed è partito verso sud. Al campo vistano di Luvash ha aiutato in segreto **Patrina Velikovna** a vendicarsi degli elfi del crepuscolo, diventando sua alleata.",
   "capitoli": [
    {
-    "titolo": "Una casa a Vallaki",
-    "testo": "Il gruppo ha comprato una casa a Vallaki, nel quartiere mercantile, e ha commissionato alcuni lavori.",
+    "titolo": "La maschera di Haidar",
+    "testo": "L'anima di Haidar era rimasta nella sua maschera: chi la indossa viene posseduto, la sua anima si addormenta e ne acquisisce i poteri. Dopo una lunga discussione il gruppo l'ha fatta indossare a un passante scelto a caso, un cittadino di Vallaki padre di famiglia. Avvolto da fiamme nere, l'uomo è diventato **Iskandar**, un warlock che porta il simbolo di **Tharizdun**, il dio incatenato da tutte le altre divinità, e che sente nella sua testa la voce di Haidar. Iskandar vuole lasciare la valle e uccidere **Kas**, un vampiro prigioniero di un altro dominio del terrore, forse potente quanto Strahd. Poco dopo ha ucciso ritualmente la moglie e i figli dell'uomo come offerta al suo dio, e si è unito al gruppo. Intanto Vaelen continua a rigenerarsi: dalla testa sono ricresciuti il collo, le braccia e parte del petto."
+   },
+   {
+    "titolo": "La famiglia Wachter",
+    "testo": "Al Bacio della Strega il gruppo ha ritrovato Suthar, che ha ripreso in spalla il suo vecchio spadone. Suthar ha parlato della **famiglia Wachter**: nobili antichi e potenti quasi quanto la famiglia del barone, con cui si sono alternati al governo di Vallaki, giudicando ogni suo errore. Sono ricchi e pericolosi, e si dice che siano alleati del Conte, ma nessuno ha mai osato accusarli. Secondo Suthar, senza un nome e un po' di prestigio Lady Fiona Wachter non riceverà mai il gruppo. Nei documenti trovati nella grotta di Meredit, i nomi di Padre Lucian e di Lady Wachter erano gli unici senza la scritta «uccidi»."
+   },
+   {
+    "titolo": "In biblioteca",
+    "testo": "Nella biblioteca cittadina, con una tessera da una moneta d'argento valida un anno, sono stati consultati quattro tomi sulla storia della valle.",
     "lista": [
-     "Una forgia",
-     "Un banco da lavoro da orefice",
-     "Un piccolo laboratorio alchemico"
+     "**Berez:** fu tra le prime città a resistere al Conte quando era ancora umano. Strahd la distrusse, uccidendo il re e tutti gli abitanti.",
+     "**Ordine del Drago d'Argento:** un ordine di cavalieri, sostenuto da un ricco nobile della valle, aveva una fortezza non lontano da Vallaki, forse a sud o a sud-ovest. I racconti fanno pensare che un tempo le nebbie non ci fossero.",
+     "**Monti Baratok e Ghakis:** sempre innevati e letali, abitati da manticore; il Ghakis è la vetta più alta della valle. Anche in quota c'è la nebbia.",
+     "**Collina di Yester:** un popolo barbaro vi combatté finché il Conte non lo sterminò. Oggi è abitata dai druidi, nell'ovest ancora inesplorato."
     ]
    },
    {
-    "titolo": "Suthar",
-    "testo": "Il gruppo ha guarito Suthar, un mercenario colpito da una maledizione vistana. **Ora Suthar è un alleato.**"
+    "titolo": "La Torre Arcana",
+    "testo": "La sera il gruppo è tornato alla Torre Arcana, lasciando armi e oggetti all'ingresso. Victor ha riferito che l'arcimago ha ascoltato l'allarme sull'attacco a Vallaki, ma per ora non interverrà. Ha confermato che la fortezza della visione è quella dell'Ordine del Drago d'Argento e che il drago si chiamava **Argynvost**, morto da secoli; il tempio nella neve invece gli è sconosciuto.",
+    "lista": [
+     "**Pergamena di quarto livello:** costa 2.000 mo, ma Victor può chiedere uno sconto a 1.700 mo. Chi non è membro della Torre non può trascrivere dai suoi libri.",
+     "**Entrare nella Torre:** servono una donazione di 500 mo o di un oggetto non comune, un garante e un test arcano. Victor farebbe da garante solo in caso di urgenza.",
+     "**Il telescopio:** dall'osservatorio in cima alla Torre Hanzo ha visto la stella cadente dividersi in tre. Un frammento è caduto nella Foresta di Svalich, a 2-3 giorni da Vallaki; uno a est; uno verso i Monti Ghakis, a un mese di viaggio."
+    ]
    },
    {
-    "titolo": "I genitori della bambina",
-    "testo": "Il gruppo è partito per due missioni: trovare le ossa rubate di Sant'Andral e la bambina scomparsa. Fuori città ha parlato con i genitori della bambina e ha capito subito che erano Vistani: non potendo entrare a Vallaki, le ricerche della figlia erano andate a rilento."
+    "titolo": "Verso sud",
+    "testo": "La mattina dopo il gruppo ha votato 3 a 2 di andare prima a sud, dove si trovano il campo vistano e la fortezza del Drago d'Argento, rimandando la ricerca della stella. Con una colletta ha comprato una pergamena di **Invisibilità** da 300 mo, ora trascritta nel libro degli incantesimi. Poi è partito sul carro lungo la strada principale."
    },
    {
-    "titolo": "Nella Foresta di Svalich",
-    "testo": "A sud, nella Foresta di Svalich, il gruppo ha seguito le tracce di una donna a cavallo. Ha evitato un branco di lupi e un mannaro. Più avanti ha incontrato un'orda di non morti e l'ha aggirata grazie alla furtività, fino a trovare una caverna."
+    "titolo": "Patrina",
+    "testo": "Lungo la strada **Patrina Velikovna** è scesa dal cielo su due ali nere: il corpo di progenie vampirica che possiede si sta sgretolando. Ha percepito il **frammento d'ambra**, che nello zaino batte come un cuore: il **Tempio d'Ambra** vuole essere riaperto, ed è il luogo più importante e più pericoloso della valle. Secondo lei il frammento ha scelto il gruppo e forse lo condurrà ad altri frammenti. In cambio della sua alleanza e dei segreti della valle, Patrina ha chiesto aiuto per vendicarsi del suo vecchio clan, gli **elfi del crepuscolo**, che la lapidarono perché stava per sposare Strahd. Per punirli il Conte aveva già mandato Rahadin a uccidere le donne e i bambini del clan e a tagliare le orecchie agli uomini. Patrina avrebbe risparmiato solo il fratello, un codardo. Il gruppo ha accettato di tenere a bada i Vistani, cercando di causare meno morti possibile."
    },
    {
-    "titolo": "Meredit e il Cavaliere della Morte",
-    "testo": "Nella caverna Meredit, una donna bellissima, stava al centro di un oscuro rituale di negromanzia. Con le ossa e altri materiali aveva dato vita a un potente **Cavaliere della Morte**. Il gruppo ci ha parlato e l'ha fatta infuriare prendendosi troppe confidenze sul Conte. Quando Haidar ha quasi insultato Strahd, Meredit lo ha colpito in pieno petto con un Raggio di morte e lui è crollato a terra, morente. Meredit se n'è andata senza difficoltà, lasciando il gruppo al Cavaliere."
+    "titolo": "Il clan di Luvash",
+    "testo": "Il campo, su una collina vicino al fiume, ospita il clan vistano di **Luvash**: una trentina di Vistani armati e una dozzina di elfi del crepuscolo dalle orecchie mozzate, tutti uomini. Il clan è stanziale e ostile a quello di Madame Eva. Luvash ha accolto il gruppo per aver vendicato la famiglia di **Arabelle**: durante la festa il pescatore è stato bruciato vivo sul falò.",
+    "lista": [
+     "**Ricompensa:** un oggetto a scelta dal carro di Luvash. Il gruppo ha scelto il portagioie: anelli e orecchini per **600 mo**, 100 a testa. Era la ricompensa di minor valore.",
+     "**Ezmerelda d'Avenir** non è al campo: ha rubato un cavallo al clan. Il gruppo ha risarcito il clan con **100 mo**."
+    ]
    },
    {
-    "titolo": "La fuga",
-    "testo": "Il Cavaliere della Morte con una sola mossa ha ferito tutto il gruppo e **ha ucciso Haidar**. Il gruppo è fuggito mentre Vaelen rallentava il Cavaliere. La mattina dopo il gruppo ha trovato il corpo di Vaelen maciullato, ma **il suo occhio si muoveva ancora e si stava rigenerando**. Ha trovato anche dei documenti con bersagli e luoghi da colpire a Vallaki."
+    "titolo": "L'attacco all'alba",
+    "testo": "Alle cinque del mattino il gruppo ha fatto comparire un'illusione di **Madame Eva** che fluttuava sul campo e un famiglio che sputava fuoco sui carri, per far ricadere la colpa sul clan rivale; Iskandar ha dato fuoco ad alcuni Vistani, uccidendone due o tre. Intanto Patrina ha incendiato le case degli elfi del crepuscolo e li ha uccisi quasi tutti. Luvash ha abbattuto il famiglio con un archibugio e i Vistani hanno dissolto l'illusione, senza scoprire il gruppo. Il gruppo si è unito a Luvash **fingendo di attaccare Patrina**, per darle il tempo di finire. Confuso da un incantesimo, Luvash ha ferito alla schiena Arrigal, che ha cercato di farlo rinsavire colpendolo con l'elsa della frusta infuocata."
    },
    {
-    "titolo": "La bambina",
-    "testo": "Il famiglio di Merrits ha trovato le tracce della bambina. Un pescatore l'aveva rapita e affogata nel lago per essere benedetto dal Signore del lago, che però non gli ha risposto. Il gruppo, inorridito, ha portato il pescatore ai Vistani, che lo hanno portato al loro accampamento. Per ringraziare, i Vistani hanno invitato il gruppo a raggiungerli per ricevere altro aiuto."
-   },
-   {
-    "titolo": "Ritorno a Vallaki",
-    "testo": "Il gruppo ha avvisato Victor dei documenti, ma difficilmente il barone ascolterà il gruppo o suo figlio. Toccherà al gruppo difendere Vallaki, trovando più alleati o più potere. Con Padre Lucian il gruppo ha celebrato il funerale di Haidar. Lo sconforto attanaglia il gruppo."
+    "titolo": "Cacciati dal campo",
+    "testo": "Spazientiti dall'inettitudine del gruppo in battaglia, i Vistani lo hanno mandato via dall'accampamento. Più tardi il gruppo ha ritrovato Patrina, che nel frattempo aveva portato via **suo fratello** e **una Vistana**."
    }
   ]
  },
@@ -390,12 +474,12 @@
    "titolo": "Obiettivi del gruppo",
    "nota": "dal master",
    "voci": [
-    "**Salvare Vallaki:** difendere la città dagli attacchi indicati nei documenti trovati, ottenendo più alleati o più potere.",
-    "**Van Richten:** trovarlo e parlarci, prima di decidere sull'offerta di Strahd.",
-    "**Frammento d'ambra:** scoprire dove conduce, tra il tempio nella neve e la fortezza abbandonata.",
-    "**La Stella di Hanzo:** osservare la bizzarra stella.",
-    "**Il clan vistano:** andare a trovare i Vistani che hanno offerto aiuto.",
-    "**Alleati in città:** cercarne di nuovi a Vallaki."
+    "**Salvare Vallaki:** difendere la città dagli attacchi indicati nei documenti di Meredit (torri di guardia, cancello, chiesa, villa del barone, Torre Arcana), trovando più alleati o più potere. L'arcimago è stato avvisato ma per ora non interverrà.",
+    "**Van Richten:** trovarlo e parlarci, prima di decidere sull'offerta di Strahd. La pista è Ezmerelda d'Avenir, che non era al campo di Luvash.",
+    "**Fortezza del Drago d'Argento:** raggiungerla, a sud o a sud-ovest di Vallaki. È la fortezza della visione del frammento d'ambra.",
+    "**Frammento d'ambra:** secondo Patrina il Tempio d'Ambra vuole essere riaperto e il frammento può condurre ad altri frammenti. Il tempio nella neve resta sconosciuto.",
+    "**La stella di Hanzo:** un frammento è nella Foresta di Svalich, a 2-3 giorni da Vallaki; altri potrebbero prenderlo prima. Gli altri due sono a est e verso i Monti Ghakis, a un mese di viaggio.",
+    "**Alleati in città:** la famiglia Wachter riceve solo chi ha un nome e prestigio; entrare nella Torre Arcana darebbe più peso al gruppo."
    ]
   },
   {
@@ -403,16 +487,20 @@
    "voci": [
     "**Ossa di Sant'Andral:** Meredit le ha usate per creare il Cavaliere della Morte. Riportarle a Padre Lucian è ancora da fare.",
     "**Offerta di Strahd:** è ancora senza risposta. Le teste richieste sono quelle di Van Richten, del barone e di Padre Lucian, da consegnare entro il 30° giorno del calendario.",
+    "**Patrina Velikovna:** ora è alleata e ha promesso di svelare i segreti della valle. Il suo corpo si sta sgretolando.",
+    "**Entrare nella Torre Arcana:** donazione di 500 mo o di un oggetto non comune, un garante e un test arcano.",
     "**Lupi mannari:** cacciarli nella foresta, 150 mo a testa. Nella Foresta di Svalich il nome di Emil Toranescu potrebbe evitare un loro attacco.",
-    "**Spedizione mineraria:** scoprire cosa è successo all'ultima spedizione e come è stata distrutta. 1.500 mo.",
-    "**Patrina Velikovna:** aspettare che si faccia viva a Vallaki."
+    "**Spedizione mineraria:** scoprire cosa è successo all'ultima spedizione e come è stata distrutta. 1.500 mo."
    ]
   },
   {
    "titolo": "Da ricordare",
    "voci": [
-    "**Haidar** è morto, ucciso dal Cavaliere della Morte. Il funerale è stato celebrato con Padre Lucian.",
-    "**Vaelen:** il suo occhio si sta rigenerando.",
+    "**Iskandar:** è nato dalla maschera di Haidar nel corpo di un cittadino di Vallaki, di cui ha ucciso la famiglia. Serve Tharizdun e vuole uccidere il vampiro Kas.",
+    "**Vaelen:** si sta rigenerando; ora ha testa, collo, braccia e parte del petto.",
+    "**Clan di Luvash:** ha cacciato il gruppo dall'accampamento ed è ostile al clan di Madame Eva, a cui il gruppo ha cercato di dare la colpa dell'attacco.",
+    "**Bottino:** 600 mo in anelli e orecchini dal portagioie di Luvash, 100 a testa, da dividere.",
+    "**Pergamene:** Invisibilità comprata per 300 mo e trascritta; una pergamena di quarto livello costa 1.700 mo da Victor.",
     "**Casa nel quartiere mercantile:** forgia, banco da orefice e laboratorio alchemico commissionati.",
     "**Victor:** farsi dare il cristallo della memoria e riavere la pergamena di Tempesta di fulmini. Non sa che è stato Strahd ad addormentarlo.",
     "**Teletrasporto:** sull'Isola Fantasma i cerchi per Vallaki e Barovia funzionano.",
