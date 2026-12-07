@@ -113,6 +113,62 @@ h3 { font: 700 26px/1.15 var(--display); margin: 0 0 8px; }
 .gruppo li { padding-left: 22px; position: relative; font-size: 16px; }
 .gruppo li::before { content: ""; position: absolute; left: 2px; top: 9px; width: 8px; height: 8px; border: 1px solid var(--sangue); transform: rotate(45deg); }
 
+
+/* Party */
+.party { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
+.pg { background: var(--pietra); border: 1px solid var(--linea); display: grid; grid-template-rows: auto 1fr; }
+.pg.Caduto { opacity: .72; }
+.ritratto { aspect-ratio: 4 / 5; background: radial-gradient(70% 60% at 50% 35%, #2a2429, var(--notte)); border-bottom: 1px solid var(--linea); position: relative; overflow: hidden; display: grid; place-items: center; }
+.ritratto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pg.Caduto .ritratto img { filter: grayscale(1); }
+.ritratto .iniziale { font: 700 120px/1 var(--display); color: var(--linea); }
+.ritratto .stato { position: absolute; top: 12px; left: 12px; font: 500 13px var(--label); letter-spacing: .1em; padding: 2px 8px; background: rgba(16,14,17,.85); border: 1px solid var(--c, var(--nebbia)); color: var(--c, var(--nebbia)); }
+.stato-vita { --c: var(--ok); } .stato-caduto { --c: var(--sangue); } .stato-altro { --c: var(--ambra); }
+.pg-testo { padding: 16px 18px 20px; display: grid; gap: 8px; align-content: start; }
+.pg-testo h3 { margin: 0; font-size: 28px; }
+.pg-testo .alias { margin: -4px 0 0; color: var(--nebbia); font-style: italic; font-size: 16px; }
+.schede { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.schede li { font: 500 13px var(--label); letter-spacing: .08em; border: 1px solid var(--linea); padding: 2px 8px; color: var(--pergamena); }
+.schede li span { color: var(--nebbia); margin-right: 4px; }
+.pg-testo p { margin: 0; font-size: 16px; }
+.pg-testo ul.tratti { margin: 0; padding-left: 18px; font-size: 15px; color: var(--nebbia); }
+.avviso { color: var(--nebbia); font-size: 15px; margin: 24px 0 0; max-width: 70ch; }
+
+
+/* Carta di Barovia */
+.carta { display: grid; grid-template-columns: minmax(0, 2.2fr) minmax(260px, 1fr); gap: 20px; margin-bottom: 40px; }
+@media (max-width: 860px) { .carta { grid-template-columns: 1fr; } }
+.carta-svg { background: var(--pietra); border: 1px solid var(--linea); }
+.carta-svg svg { display: block; width: 100%; height: auto; }
+.carta-svg .pin { cursor: pointer; }
+.carta-svg .pin:focus { outline: none; }
+.carta-svg .pin:focus-visible .rombo, .carta-svg .pin.on .rombo { stroke: var(--pergamena); stroke-width: 2.5; }
+.carta-svg .pin .alone { opacity: 0; }
+.carta-svg .pin.on .alone { opacity: 1; }
+.carta-svg text { font-family: var(--label); letter-spacing: .06em; }
+.legenda { display: flex; gap: 16px; flex-wrap: wrap; padding: 10px 14px; border-top: 1px solid var(--linea); font: 500 14px var(--label); letter-spacing: .06em; color: var(--nebbia); }
+.legenda i { display: inline-block; width: 10px; height: 10px; transform: rotate(45deg); margin-right: 8px; vertical-align: 1px; }
+.legenda .v { background: var(--sangue); } .legenda .n { border: 1.5px solid var(--ambra); }
+.scheda-luogo { background: var(--pietra); border: 1px solid var(--linea); border-top: 3px solid var(--sangue); padding: 18px 20px; display: grid; gap: 10px; align-content: start; }
+.scheda-luogo.noto { border-top-color: var(--ambra); }
+.scheda-luogo h3 { margin: 0; font-size: 26px; }
+.scheda-luogo p { margin: 0; font-size: 16px; }
+.scheda-luogo .tipo { font: 500 13px var(--label); letter-spacing: .1em; color: var(--nebbia); }
+.altrove { margin-top: 8px; border-top: 1px solid var(--linea); padding-top: 12px; }
+.altrove h4 { margin: 0 0 6px; font: 500 14px var(--label); letter-spacing: .1em; color: var(--nebbia); }
+.altrove ul { margin: 0; padding-left: 18px; font-size: 15px; display: grid; gap: 6px; }
+.carta-nota { color: var(--nebbia); font-size: 15px; margin: 8px 0 0; }
+
+/* Mappe */
+.mappe { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+.mappa { margin: 0; background: var(--pietra); border: 1px solid var(--linea); }
+.mappa a { display: block; }
+.mappa img { width: 100%; display: block; aspect-ratio: 4 / 3; object-fit: cover; }
+.mappa figcaption { padding: 12px 16px 16px; }
+.mappa figcaption strong { display: block; font: 700 22px/1.2 var(--display); color: var(--pergamena); }
+.mappa figcaption span { color: var(--nebbia); font-size: 15px; }
+.vuoto-box { border: 1px dashed var(--linea); padding: 40px 24px; text-align: center; color: var(--nebbia); max-width: 640px; }
+
 footer { padding: 32px 0 48px; color: var(--nebbia); font-size: 15px; }
 .errore { padding: 48px 0; }
 </style>
@@ -136,6 +192,8 @@ footer { padding: 32px 0 48px; color: var(--nebbia); font-size: 15px; }
     <li><a href="#persone"><b>III</b>Persone</a></li>
     <li><a href="#ultima"><b>IV</b>Dove eravamo rimasti</a></li>
     <li><a href="#da-fare"><b>V</b>Cosa fare ora</a></li>
+    <li><a href="#party"><b>VI</b>Il party</a></li>
+    <li><a href="#mappe"><b>VII</b>Mappe</a></li>
   </ol>
 </nav>
 <main id="main">
@@ -164,6 +222,18 @@ footer { padding: 32px 0 48px; color: var(--nebbia); font-size: 15px; }
     <h2><small>Capitolo V</small>Cosa fare ora</h2>
     <p class="lead">Missioni aperte, decisioni da prendere e cose da non dimenticare.</p>
     <div class="gruppi" id="da-fare-lista"></div>
+  </div></section>
+  <section id="party"><div class="wrap">
+    <h2><small>Capitolo VI</small>Il party</h2>
+    <p class="lead">Chi cammina con noi nelle nebbie di Barovia, e chi vi è rimasto.</p>
+    <div class="party" id="party-lista"></div>
+    <p class="avviso">Manca qualcosa? Mandate ad Alessandro ritratto, razza, classe e livello del vostro personaggio.</p>
+  </div></section>
+  <section id="mappe"><div class="wrap">
+    <h2><small>Capitolo VII</small>Mappe</h2>
+    <p class="lead">Tocca un luogo sulla carta per leggere cosa è successo lì. Le mappe raccolte in gioco compariranno sotto.</p>
+    <div id="carta"></div>
+    <div class="mappe" id="mappe-lista"></div>
   </div></section>
 </main>
 <footer><div class="wrap">Tratto dalle registrazioni delle sessioni e dai messaggi del gruppo. Nomi e cifre con "probabile" o "incerto" vanno confermati al tavolo.</div></footer>
@@ -236,6 +306,74 @@ footer { padding: 32px 0 48px; color: var(--nebbia); font-size: 15px; }
     }, { rootMargin: "-40% 0px -55% 0px" });
     document.querySelectorAll("main section").forEach(function (s) { io.observe(s); });
   }
+
+  function caricaParty(p) {
+    $("party-lista").innerHTML = p.membri.map(function (m) {
+      var st = m.stato === "In vita" ? "stato-vita" : (m.stato === "Caduto" ? "stato-caduto" : "stato-altro");
+      var foto = m.immagine ? '<img src="' + esc(m.immagine) + '" alt="Ritratto di ' + esc(m.nome) + '" loading="lazy">' : '<span class="iniziale" aria-hidden="true">' + esc(m.nome.charAt(0)) + '</span>';
+      var schede = [["Razza", m.razza], ["Classe", m.classe], ["Livello", m.livello], ["Giocatore", m.giocatore]].filter(function (x) { return x[1]; })
+        .map(function (x) { return '<li><span>' + x[0] + '</span>' + esc(x[1]) + '</li>'; }).join("");
+      var tratti = (m.tratti || []).length ? '<ul class="tratti">' + m.tratti.map(function (t) { return '<li>' + md(t) + '</li>'; }).join("") + '</ul>' : "";
+      return '<article class="pg ' + (m.stato === "Caduto" ? "Caduto" : "") + '"><div class="ritratto">' + foto + '<span class="stato ' + st + '">' + esc(m.stato) + '</span></div>' +
+        '<div class="pg-testo"><h3>' + esc(m.nome) + '</h3>' + (m.altroNome ? '<p class="alias">' + esc(m.altroNome) + '</p>' : "") +
+        (schede ? '<ul class="schede">' + schede + '</ul>' : "") + (m.descrizione ? '<p>' + md(m.descrizione) + '</p>' : "") + tratti + '</div></article>';
+    }).join("");
+  }
+  function disegnaCarta(c) {
+    var V = "#b33a31", A = "#c9a058";
+    var albero = '<path d="M6 2 L10 10 L2 10 Z" fill="none" stroke="#2c2730" stroke-width="1"/>';
+    var monti = function (y, x0, x1) { var d = "M" + x0 + " " + y; for (var x = x0; x < x1; x += 34) d += " L" + (x + 17) + " " + (y - 22 - (x * 7 % 13)) + " L" + (x + 34) + " " + y; return '<path d="' + d + '" fill="none" stroke="#3b343c" stroke-width="2" stroke-linejoin="round"/>'; };
+    var svg = '<svg viewBox="0 0 1000 660" role="img" aria-label="' + esc(c.titolo) + '">' +
+      '<defs><pattern id="bosco" width="22" height="20" patternUnits="userSpaceOnUse">' + albero + '<g transform="translate(11 10)">' + albero + '</g></pattern>' +
+      '<radialGradient id="nebbia" cx="50%" cy="50%" r="60%"><stop offset="62%" stop-color="#100e11" stop-opacity="0"/><stop offset="100%" stop-color="#100e11" stop-opacity=".95"/></radialGradient></defs>' +
+      '<rect width="1000" height="660" fill="#17141a"/>' +
+      '<path d="M60 170 C 200 120, 420 130, 620 150 S 930 200, 960 260 L 960 560 C 820 620, 560 640, 300 630 S 60 560, 50 420 Z" fill="url(#bosco)"/>' +
+      monti(110, 40, 960) + monti(80, 120, 880) + monti(640, 600, 980) +
+      '<path d="M296 300 C 330 380, 340 440, 372 520 S 410 610, 430 660" fill="none" stroke="#2e4350" stroke-width="4" stroke-linecap="round"/>' +
+      '<ellipse cx="280" cy="245" rx="118" ry="72" fill="#1c2830" stroke="#2e4350" stroke-width="2"/>' +
+      '<ellipse cx="282" cy="243" rx="18" ry="11" fill="#211d22" stroke="#3b343c"/>' +
+      '<path d="M440 305 C 520 300, 600 330, 700 320 S 790 330, 880 285" fill="none" stroke="#5c514c" stroke-width="2.5" stroke-dasharray="7 6"/>' +
+      '<path d="M440 305 C 410 290, 380 275, 360 262" fill="none" stroke="#5c514c" stroke-width="2.5" stroke-dasharray="7 6"/>' +
+      '<path d="M770 352 l20 -40 l20 40 Z" fill="#211d22" stroke="#4a4249" stroke-width="1.5"/>' +
+      '<text x="280" y="335" text-anchor="middle" fill="#4f6a78" font-size="15" font-style="italic">Lago Zarovich</text>' +
+      '<text x="640" y="430" text-anchor="middle" fill="#4a4249" font-size="22" letter-spacing=".3em">FORESTA DI SVALICH</text>' +
+      '<rect width="1000" height="660" fill="url(#nebbia)" pointer-events="none"/>' +
+      '<text x="500" y="36" text-anchor="middle" fill="#6b636c" font-size="14" letter-spacing=".4em">LE NEBBIE</text>' +
+      '<text x="500" y="648" text-anchor="middle" fill="#6b636c" font-size="14" letter-spacing=".4em">LE NEBBIE</text>' +
+      c.luoghi.map(function (l, i) {
+        var col = l.stato === "visitato" ? V : A, fill = l.stato === "visitato" ? V : "#17141a";
+        var right = l.x < 800, tx = right ? l.x + 16 : l.x - 16;
+        return '<g class="pin" tabindex="0" role="button" data-i="' + i + '" aria-label="' + esc(l.nome) + '">' +
+          '<circle class="alone" cx="' + l.x + '" cy="' + l.y + '" r="20" fill="none" stroke="' + col + '" stroke-opacity=".5"/>' +
+          '<rect class="rombo" x="' + (l.x - 7) + '" y="' + (l.y - 7) + '" width="14" height="14" transform="rotate(45 ' + l.x + ' ' + l.y + ')" fill="' + fill + '" stroke="' + col + '" stroke-width="2"/>' +
+          '<text x="' + tx + '" y="' + (l.y + 5) + '" text-anchor="' + (right ? "start" : "end") + '" fill="#e7ddcb" font-size="15" paint-order="stroke" stroke="#100e11" stroke-width="4">' + esc(l.nome) + '</text></g>';
+      }).join("") + '</svg>';
+    var altrove = (c.altrove || []).length ? '<div class="altrove"><h4>Luoghi noti, posizione sconosciuta</h4><ul>' + c.altrove.map(function (a) { return '<li><strong>' + esc(a.nome) + ':</strong> ' + md(a.testo) + '</li>'; }).join("") + '</ul></div>' : "";
+    $("carta").innerHTML = '<h3>' + esc(c.titolo) + '</h3><div class="carta"><div class="carta-svg">' + svg +
+      '<div class="legenda"><span><i class="v"></i>Visitato</span><span><i class="n"></i>Conosciuto, non ancora visitato</span></div></div>' +
+      '<div><div class="scheda-luogo" id="scheda-luogo" aria-live="polite"></div>' + altrove + '</div></div>' +
+      (c.nota ? '<p class="carta-nota">' + md(c.nota) + '</p>' : "");
+    function scegli(i) {
+      var l = c.luoghi[i];
+      Array.prototype.forEach.call(document.querySelectorAll("#carta .pin"), function (g) { g.classList.toggle("on", +g.getAttribute("data-i") === i); });
+      var box = $("scheda-luogo");
+      box.className = "scheda-luogo" + (l.stato === "noto" ? " noto" : "");
+      box.innerHTML = '<span class="tipo">' + (l.stato === "visitato" ? "Visitato" : "Conosciuto, non ancora visitato") + '</span><h3>' + esc(l.nome) + '</h3><p>' + md(l.testo) + '</p>';
+    }
+    $("carta").addEventListener("click", function (e) { var g = e.target.closest(".pin"); if (g) scegli(+g.getAttribute("data-i")); });
+    $("carta").addEventListener("keydown", function (e) { var g = e.target.closest(".pin"); if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); scegli(+g.getAttribute("data-i")); } });
+    var start = 0; c.luoghi.forEach(function (l, i) { if (l.nome === "Vallaki") start = i; });
+    scegli(start);
+  }
+  function caricaMappe(m) {
+    if (m.carta) disegnaCarta(m.carta);
+    $("mappe-lista").innerHTML = m.mappe.length ? m.mappe.map(function (x) {
+      return '<figure class="mappa"><a href="' + esc(x.immagine) + '" target="_blank" rel="noopener"><img src="' + esc(x.immagine) + '" alt="' + esc(x.titolo) + '" loading="lazy"></a><figcaption><strong>' + esc(x.titolo) + '</strong>' + (x.descrizione ? '<span>' + md(x.descrizione) + '</span>' : "") + '</figcaption></figure>';
+    }).join("") : (m.carta ? "" : '<div class="vuoto-box">Ancora nessuna mappa. Mandatele ad Alessandro e compariranno qui.</div>');
+  }
+  function json(u) { return fetch(u, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  json("party.json").then(caricaParty).catch(function () { $("party-lista").innerHTML = '<p class="vuoto">Non riesco a caricare il party.</p>'; });
+  json("mappe.json").then(caricaMappe).catch(function () { $("mappe-lista").innerHTML = '<p class="vuoto">Non riesco a caricare le mappe.</p>'; });
 
   fetch("data.json", { cache: "no-store" })
     .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })

@@ -1,0 +1,86 @@
+{
+ "nota": "Per aggiungere un ritratto: metti l'immagine in img/party/ e scrivi il percorso nel campo \"immagine\". I campi vuoti non vengono mostrati.",
+ "membri": [
+  {
+   "nome": "Merrits",
+   "altroNome": "Feuni Floris",
+   "giocatore": "",
+   "razza": "",
+   "classe": "",
+   "livello": "",
+   "stato": "In vita",
+   "immagine": "",
+   "descrizione": "Si è presentato a tutti come Merrits per prudenza; il suo vero nome è Feuni Floris. Kian è il suo tutore.",
+   "tratti": [
+    "Ha un famiglio, che ha trovato le tracce della bambina scomparsa",
+    "Ha portato il teschio del drago d'argento alla chiesa del villaggio di Barovia"
+   ]
+  },
+  {
+   "nome": "Kian",
+   "altroNome": "",
+   "giocatore": "",
+   "razza": "",
+   "classe": "",
+   "livello": "",
+   "stato": "In vita",
+   "immagine": "",
+   "descrizione": "Il tutore di Merrits, che si occupa della sua crescita.",
+   "tratti": []
+  },
+  {
+   "nome": "Vaelen",
+   "altroNome": "",
+   "giocatore": "",
+   "razza": "",
+   "classe": "",
+   "livello": "",
+   "stato": "In rigenerazione",
+   "immagine": "",
+   "descrizione": "Ha rallentato il Cavaliere della Morte per far fuggire il gruppo e il suo corpo è stato maciullato. Dal suo occhio si sta rigenerando: ora ha testa, collo, braccia e parte del petto.",
+   "tratti": [
+    "Porta il Teschio Maledetto, che assorbe le anime; il legame non si può spezzare"
+   ]
+  },
+  {
+   "nome": "Hanzo",
+   "altroNome": "",
+   "giocatore": "",
+   "razza": "",
+   "classe": "",
+   "livello": "",
+   "stato": "In vita",
+   "immagine": "",
+   "descrizione": "Al Bacio della Strega ha affrontato Boris: ha perso, ma si è guadagnato un po' di rispetto.",
+   "tratti": [
+    "Dall'osservatorio della Torre Arcana ha visto la stella cadente dividersi in tre"
+   ]
+  },
+  {
+   "nome": "Iskandar",
+   "altroNome": "",
+   "giocatore": "",
+   "razza": "",
+   "classe": "Warlock",
+   "livello": "",
+   "stato": "In vita",
+   "immagine": "",
+   "descrizione": "Nato dalla maschera di Haidar nel corpo di un cittadino di Vallaki. Porta il simbolo di Tharizdun e sente nella testa la voce di Haidar.",
+   "tratti": [
+    "Vuole lasciare la valle e uccidere il vampiro Kas"
+   ]
+  },
+  {
+   "nome": "Haidar",
+   "altroNome": "",
+   "giocatore": "",
+   "razza": "",
+   "classe": "",
+   "livello": "",
+   "stato": "Caduto",
+   "immagine": "",
+   "descrizione": "Ucciso dal Cavaliere della Morte di Meredit nella Foresta di Svalich. Il funerale è stato celebrato con Padre Lucian. La sua anima era rimasta nella maschera da cui è nato Iskandar.",
+   "tratti": []
+  }
+ ]
+}
