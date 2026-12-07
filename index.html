@@ -157,6 +157,15 @@ h3 { font: 700 26px/1.15 var(--display); margin: 0 0 8px; }
 .altrove { margin-top: 8px; border-top: 1px solid var(--linea); padding-top: 12px; }
 .altrove h4 { margin: 0 0 6px; font: 500 14px var(--label); letter-spacing: .1em; color: var(--nebbia); }
 .altrove ul { margin: 0; padding-left: 18px; font-size: 15px; display: grid; gap: 6px; }
+.apri-mappa { justify-self: start; font: 500 14px var(--label); letter-spacing: .08em; background: transparent; color: var(--ambra); border: 1px solid var(--ambra); padding: 7px 14px; cursor: pointer; }
+.apri-mappa:hover { background: rgba(201,160,88,.1); }
+.visore { position: fixed; inset: 0; z-index: 20; background: rgba(8,7,9,.98); display: none; padding: 16px; }
+.visore.aperto { display: grid; grid-template-rows: auto 1fr; gap: 12px; }
+.visore-barra { display: flex; align-items: center; gap: 12px; max-width: 1400px; width: 100%; margin: 0 auto; }
+.visore-barra h3 { margin: 0; flex: 1; font-size: 28px; }
+.visore-barra a, .visore-barra button { font: 500 14px var(--label); letter-spacing: .08em; color: var(--pergamena); background: transparent; border: 1px solid var(--linea); padding: 7px 14px; cursor: pointer; text-decoration: none; }
+.visore-corpo { overflow: auto; display: grid; place-items: center; min-height: 0; }
+.visore-corpo img { max-width: min(1400px, 100%); max-height: calc(100vh - 100px); width: auto; height: auto; display: block; border: 1px solid var(--linea); }
 .carta-nota { color: var(--nebbia); font-size: 15px; margin: 8px 0 0; }
 
 /* Mappe */
@@ -236,6 +245,10 @@ footer { padding: 32px 0 48px; color: var(--nebbia); font-size: 15px; }
     <div class="mappe" id="mappe-lista"></div>
   </div></section>
 </main>
+<div class="visore" id="visore" role="dialog" aria-modal="true" aria-labelledby="visore-titolo">
+  <div class="visore-barra"><h3 id="visore-titolo"></h3><a id="visore-link" href="#" target="_blank" rel="noopener">Apri a piena grandezza</a><button type="button" id="visore-chiudi">Chiudi</button></div>
+  <div class="visore-corpo"><img id="visore-img" alt=""></div>
+</div>
 <footer><div class="wrap">Tratto dalle registrazioni delle sessioni e dai messaggi del gruppo. Nomi e cifre con "probabile" o "incerto" vanno confermati al tavolo.</div></footer>
 
 <script>
@@ -346,7 +359,7 @@ footer { padding: 32px 0 48px; color: var(--nebbia); font-size: 15px; }
         return '<g class="pin" tabindex="0" role="button" data-i="' + i + '" aria-label="' + esc(l.nome) + '">' +
           '<circle class="alone" cx="' + l.x + '" cy="' + l.y + '" r="20" fill="none" stroke="' + col + '" stroke-opacity=".5"/>' +
           '<rect class="rombo" x="' + (l.x - 7) + '" y="' + (l.y - 7) + '" width="14" height="14" transform="rotate(45 ' + l.x + ' ' + l.y + ')" fill="' + fill + '" stroke="' + col + '" stroke-width="2"/>' +
-          '<text x="' + tx + '" y="' + (l.y + 5) + '" text-anchor="' + (right ? "start" : "end") + '" fill="#e7ddcb" font-size="15" paint-order="stroke" stroke="#100e11" stroke-width="4">' + esc(l.nome) + '</text></g>';
+          '<text x="' + tx + '" y="' + (l.y + 5) + '" text-anchor="' + (right ? "start" : "end") + '" fill="#e7ddcb" font-size="15" paint-order="stroke" stroke="#100e11" stroke-width="4">' + esc(l.nome) + (l.mappa ? ' \u2197' : '') + '</text></g>';
       }).join("") + '</svg>';
     var altrove = (c.altrove || []).length ? '<div class="altrove"><h4>Luoghi noti, posizione sconosciuta</h4><ul>' + c.altrove.map(function (a) { return '<li><strong>' + esc(a.nome) + ':</strong> ' + md(a.testo) + '</li>'; }).join("") + '</ul></div>' : "";
     $("carta").innerHTML = '<h3>' + esc(c.titolo) + '</h3><div class="carta"><div class="carta-svg">' + svg +
@@ -358,10 +371,26 @@ footer { padding: 32px 0 48px; color: var(--nebbia); font-size: 15px; }
       Array.prototype.forEach.call(document.querySelectorAll("#carta .pin"), function (g) { g.classList.toggle("on", +g.getAttribute("data-i") === i); });
       var box = $("scheda-luogo");
       box.className = "scheda-luogo" + (l.stato === "noto" ? " noto" : "");
-      box.innerHTML = '<span class="tipo">' + (l.stato === "visitato" ? "Visitato" : "Conosciuto, non ancora visitato") + '</span><h3>' + esc(l.nome) + '</h3><p>' + md(l.testo) + '</p>';
+      box.innerHTML = '<span class="tipo">' + (l.stato === "visitato" ? "Visitato" : "Conosciuto, non ancora visitato") + '</span><h3>' + esc(l.nome) + '</h3><p>' + md(l.testo) + '</p>' +
+        (l.mappa ? '<button type="button" class="apri-mappa" data-i="' + i + '">Apri la mappa di ' + esc(l.nome) + '</button>' : "");
     }
-    $("carta").addEventListener("click", function (e) { var g = e.target.closest(".pin"); if (g) scegli(+g.getAttribute("data-i")); });
-    $("carta").addEventListener("keydown", function (e) { var g = e.target.closest(".pin"); if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); scegli(+g.getAttribute("data-i")); } });
+    var ultimoFocus = null;
+    function apriMappa(l) {
+      ultimoFocus = document.activeElement;
+      $("visore-titolo").textContent = l.nome;
+      $("visore-img").src = l.mappa; $("visore-img").alt = "Mappa di " + l.nome;
+      $("visore-link").href = l.mappa;
+      $("visore").classList.add("aperto");
+      $("visore-chiudi").focus();
+    }
+    function chiudi() { $("visore").classList.remove("aperto"); if (ultimoFocus) ultimoFocus.focus(); }
+    $("visore-chiudi").addEventListener("click", chiudi);
+    $("visore").addEventListener("click", function (e) { if (e.target === $("visore") || e.target.classList.contains("visore-corpo")) chiudi(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && $("visore").classList.contains("aperto")) chiudi(); });
+    $("scheda-luogo").addEventListener("click", function (e) { var b = e.target.closest(".apri-mappa"); if (b) apriMappa(c.luoghi[+b.getAttribute("data-i")]); });
+    function attiva(i) { scegli(i); if (c.luoghi[i].mappa) apriMappa(c.luoghi[i]); }
+    $("carta").addEventListener("click", function (e) { var g = e.target.closest(".pin"); if (g) attiva(+g.getAttribute("data-i")); });
+    $("carta").addEventListener("keydown", function (e) { var g = e.target.closest(".pin"); if (g && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); attiva(+g.getAttribute("data-i")); } });
     var start = 0; c.luoghi.forEach(function (l, i) { if (l.nome === "Vallaki") start = i; });
     scegli(start);
   }

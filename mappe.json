@@ -1,6 +1,12 @@
 {
  "nota": "Per aggiungere una mappa: metti l'immagine in img/mappe/ e aggiungi una voce con titolo, immagine e descrizione.",
- "mappe": [],
+ "mappe": [
+  {
+   "titolo": "Vallaki",
+   "immagine": "img/mappe/vallaki.jpg",
+   "descrizione": "La città del barone: chiesa di Sant'Andral, Locanda dell'Acqua Dolce, villa del barone, Wachterhaus, Torre Arcana, Bacio della Strega e le botteghe."
+  }
+ ],
  "carta": {
   "titolo": "La valle di Barovia",
   "nota": "Mappa schematica disegnata per il diario: le distanze sono indicative. Sono segnati solo i luoghi che il gruppo conosce.",
@@ -24,7 +30,8 @@
     "x": 440,
     "y": 305,
     "stato": "visitato",
-    "testo": "La città del barone Vargas Vallakovich. Qui il gruppo ha la sua casa, nel quartiere mercantile. Fuori dalle mura si accampavano i genitori vistani della bambina scomparsa."
+    "testo": "La città del barone Vargas Vallakovich. Qui il gruppo ha la sua casa, nel quartiere mercantile. Fuori dalle mura si accampavano i genitori vistani della bambina scomparsa.",
+    "mappa": "img/mappe/vallaki.jpg"
    },
    {
     "nome": "Isola Fantasma",
