@@ -5,6 +5,11 @@
    "titolo": "Vallaki",
    "immagine": "img/mappe/vallaki.jpg",
    "descrizione": "La città del barone: chiesa di Sant'Andral, Locanda dell'Acqua Dolce, villa del barone, Wachterhaus, Torre Arcana, Bacio della Strega e le botteghe."
+  },
+  {
+   "titolo": "Villaggio di Barovia",
+   "immagine": "img/mappe/villaggio-barovia.svg",
+   "descrizione": "Pianta schematica disegnata per il diario: la chiesa con il cimitero a nord-ovest, la taverna Sangue della Vite e l'emporio di Bildrath al centro, la villa del borgomastro a sud."
   }
  ],
  "carta": {
@@ -16,7 +21,8 @@
     "x": 809,
     "y": 403,
     "stato": "visitato",
-    "testo": "Qui il gruppo ha ucciso Doru e scacciato la Strega Agatha. Nella chiesa è rimasto il teschio del drago d'argento."
+    "testo": "Qui il gruppo ha ucciso Doru e scacciato la Strega Agatha. Nella chiesa è rimasto il teschio del drago d'argento.",
+    "mappa": "img/mappe/villaggio-barovia.svg"
    },
    {
     "nome": "Castello di Ravenloft",
