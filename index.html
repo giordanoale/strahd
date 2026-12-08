@@ -338,18 +338,38 @@ footer { padding: 32px 0 48px; color: var(--nebbia); font-size: 15px; }
     var monti = function (y, x0, x1) { var d = "M" + x0 + " " + y; for (var x = x0; x < x1; x += 34) d += " L" + (x + 17) + " " + (y - 22 - (x * 7 % 13)) + " L" + (x + 34) + " " + y; return '<path d="' + d + '" fill="none" stroke="#3b343c" stroke-width="2" stroke-linejoin="round"/>'; };
     var svg = '<svg viewBox="0 0 1000 660" role="img" aria-label="' + esc(c.titolo) + '">' +
       '<defs><pattern id="bosco" width="22" height="20" patternUnits="userSpaceOnUse">' + albero + '<g transform="translate(11 10)">' + albero + '</g></pattern>' +
+      '<pattern id="roccia" width="26" height="18" patternUnits="userSpaceOnUse"><rect width="26" height="18" fill="#1d1a1f"/><path d="M2 14 L8 5 L14 14 M14 14 L19 8 L24 14" fill="none" stroke="#3a343b" stroke-width="1"/></pattern>' +
       '<radialGradient id="nebbia" cx="50%" cy="50%" r="60%"><stop offset="62%" stop-color="#100e11" stop-opacity="0"/><stop offset="100%" stop-color="#100e11" stop-opacity=".95"/></radialGradient></defs>' +
       '<rect width="1000" height="660" fill="#17141a"/>' +
-      '<path d="M60 170 C 200 120, 420 130, 620 150 S 930 200, 960 260 L 960 560 C 820 620, 560 640, 300 630 S 60 560, 50 420 Z" fill="url(#bosco)"/>' +
-      monti(110, 40, 960) + monti(80, 120, 880) + monti(640, 600, 980) +
-      '<path d="M296 300 C 330 380, 340 440, 372 520 S 410 610, 430 660" fill="none" stroke="#2e4350" stroke-width="4" stroke-linecap="round"/>' +
-      '<ellipse cx="280" cy="245" rx="118" ry="72" fill="#1c2830" stroke="#2e4350" stroke-width="2"/>' +
-      '<ellipse cx="282" cy="243" rx="18" ry="11" fill="#211d22" stroke="#3b343c"/>' +
-      '<path d="M440 305 C 520 300, 600 330, 700 320 S 790 330, 880 285" fill="none" stroke="#5c514c" stroke-width="2.5" stroke-dasharray="7 6"/>' +
-      '<path d="M440 305 C 410 290, 380 275, 360 262" fill="none" stroke="#5c514c" stroke-width="2.5" stroke-dasharray="7 6"/>' +
-      '<path d="M770 352 l20 -40 l20 40 Z" fill="#211d22" stroke="#4a4249" stroke-width="1.5"/>' +
-      '<text x="280" y="335" text-anchor="middle" fill="#4f6a78" font-size="15" font-style="italic">Lago Zarovich</text>' +
-      '<text x="640" y="430" text-anchor="middle" fill="#4a4249" font-size="22" letter-spacing=".3em">FORESTA DI SVALICH</text>' +
+      '<rect width="1000" height="660" fill="url(#bosco)"/>' +
+      '<path d="M205 357 Q196 286 264 274 Q332 262 403 274 Q474 286 504 320 Q533 353 528 414 Q522 475 504 545 Q486 616 409 631 Q332 646 285 616 Q237 585 225 506 Q213 427 205 357 Z" fill="url(#roccia)" stroke="#2f2a30" stroke-width="1"/>' +
+      '<path d="M539 235 Q510 152 605 134 Q699 116 732 155 Q765 195 756 268 Q747 341 699 360 Q652 378 611 347 Q569 317 539 235 Z" fill="url(#roccia)" stroke="#2f2a30" stroke-width="1"/>' +
+      '<path d="M0 37 Q0 0 500 0 Q1000 0 1000 27 Q1000 55 885 67 Q771 79 682 61 Q593 43 504 55 Q415 67 326 58 Q237 49 119 61 Q0 73 0 37 Z" fill="url(#roccia)" stroke="#2f2a30" stroke-width="1"/>' +
+      '<path d="M21 311 Q24 256 71 259 Q119 262 127 302 Q136 341 104 366 Q71 390 44 378 Q18 366 21 311 Z" fill="url(#roccia)" stroke="#2f2a30" stroke-width="1"/>' +
+      '<path d="M356 177 Q362 244 370 280 Q379 317 368 347 Q356 378 320 402 Q285 427 273 440 L261 454" fill="none" stroke="#2e4350" stroke-width="3" stroke-linecap="round"/>' +
+      '<path d="M202 463 Q119 427 98 414 Q77 402 39 390 L0 378" fill="none" stroke="#2e4350" stroke-width="3" stroke-linecap="round"/>' +
+      '<path d="M202 229 Q119 235 59 233 L0 232" fill="none" stroke="#2e4350" stroke-width="2.5" stroke-linecap="round"/>' +
+      '<path d="M682 427 Q741 454 800 446 Q860 439 930 434 L1000 430" fill="none" stroke="#2e4350" stroke-width="2.5" stroke-linecap="round"/>' +
+      '<path d="M326 151 Q320 131 341 117 Q362 104 412 101 Q462 98 507 107 Q551 116 557 137 Q563 158 542 171 Q522 183 468 183 Q415 183 373 177 Q332 171 326 151 Z" fill="#1c2830" stroke="#2e4350" stroke-width="1.5"/>' +
+      '<path d="M218 179 Q210 161 227 157 Q243 152 249 168 Q255 183 240 190 Q225 196 218 179 Z" fill="#1c2830" stroke="#2e4350" stroke-width="1.5"/>' +
+      '<path d="M199 458 Q196 445 228 441 Q261 438 271 453 Q282 469 259 477 Q237 484 219 477 Q202 470 199 458 Z" fill="#1c2830" stroke="#2e4350" stroke-width="1.5"/>' +
+      '<path d="M664 405 Q663 390 675 392 Q688 393 688 407 Q689 420 677 420 Q665 419 664 405 Z" fill="#1c2830" stroke="#2e4350" stroke-width="1.5"/>' +
+      '<ellipse cx="440" cy="146" rx="11" ry="7" fill="#211d22" stroke="#3b343c"/>' +
+      '<path d="M0 192 Q113 207 157 218 Q202 229 240 242 Q279 256 305 247 Q332 238 370 232 Q409 225 451 222 Q492 219 523 216 Q554 213 556 221 Q557 229 531 239 Q504 250 507 262 Q510 274 551 289 Q593 305 599 323 Q605 341 590 378 Q575 414 599 439 Q622 463 652 460 Q682 457 717 451 Q753 445 779 427 Q806 408 865 385 Q925 363 962 363 L1000 363" fill="none" stroke="#7a4a40" stroke-width="2.5" stroke-dasharray="7 5"/>' +
+      '<path d="M593 305 Q628 305 646 299 Q664 293 686 312 L708 332" fill="none" stroke="#7a4a40" stroke-width="2" stroke-dasharray="4 4"/>' +
+      '<path d="M708 310 l12 22 l-24 0 Z" fill="#211d22" stroke="#4a4249" stroke-width="1.5"/>' +
+      '<text x="370" y="131" text-anchor="middle" fill="#4f6a78" font-size="14" font-style=\"italic\" letter-spacing=".08em">Lago Zarovich</text>' +
+      '<text x="232" y="146" text-anchor="middle" fill="#4f6a78" font-size="11" font-style=\"italic\" letter-spacing=".08em">Lago Baratok</text>' +
+      '<text x="237" y="500" text-anchor="middle" fill="#4f6a78" font-size="12" font-style=\"italic\" letter-spacing=".08em">Lago Luna</text>' +
+      '<text x="682" y="381" text-anchor="middle" fill="#4f6a78" font-size="11" font-style=\"italic\" letter-spacing=".08em">Tser Pool</text>' +
+      '<text x="391" y="286" text-anchor="middle" fill="#4f6a78" font-size="11" font-style=\"italic\" letter-spacing=".08em">Fiume Luna</text>' +
+      '<text x="877" y="457" text-anchor="middle" fill="#4f6a78" font-size="11" font-style=\"italic\" letter-spacing=".08em">Fiume Ivlis</text>' +
+      '<text x="101" y="250" text-anchor="middle" fill="#4f6a78" font-size="11" font-style=\"italic\" letter-spacing=".08em">Fiume Raven</text>' +
+      '<text x="415" y="536" text-anchor="middle" fill="#5e5660" font-size="15" letter-spacing=".3em">MONTE GHAKIS</text>' +
+      '<text x="682" y="64" text-anchor="middle" fill="#5e5660" font-size="13" letter-spacing=".3em">MONTE BARATOK</text>' +
+      '<text x="860" y="293" text-anchor="middle" fill="#4a4249" font-size="15" letter-spacing=".3em">FORESTA DI SVALICH</text>' +
+      '<text x="782" y="536" text-anchor="middle" fill="#4a4249" font-size="13" letter-spacing=".3em">FORESTA DI SVALICH</text>' +
+      '<text x="95" y="110" text-anchor="middle" fill="#4a4249" font-size="12" letter-spacing=".3em">FORESTA DI SVALICH</text>' +
       '<rect width="1000" height="660" fill="url(#nebbia)" pointer-events="none"/>' +
       '<text x="500" y="36" text-anchor="middle" fill="#6b636c" font-size="14" letter-spacing=".4em">LE NEBBIE</text>' +
       '<text x="500" y="648" text-anchor="middle" fill="#6b636c" font-size="14" letter-spacing=".4em">LE NEBBIE</text>' +

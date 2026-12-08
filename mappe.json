@@ -9,71 +9,74 @@
  ],
  "carta": {
   "titolo": "La valle di Barovia",
-  "nota": "Mappa schematica disegnata per il diario: le distanze sono indicative. Sono segnati solo i luoghi che il gruppo conosce.",
+  "nota": "Carta disegnata per il diario a partire dalla mappa che ci ha dato il master: le distanze sono indicative. Caverna di Meredit, campo di Luvash, Berez e la fortezza del Drago d'Argento sono segnati solo in modo approssimativo, a sud di Vallaki.",
   "luoghi": [
    {
     "nome": "Villaggio di Barovia",
-    "x": 880,
-    "y": 285,
+    "x": 809,
+    "y": 403,
     "stato": "visitato",
     "testo": "Qui il gruppo ha ucciso Doru e scacciato la Strega Agatha. Nella chiesa è rimasto il teschio del drago d'argento."
    },
    {
     "nome": "Castello di Ravenloft",
-    "x": 790,
-    "y": 340,
+    "x": 708,
+    "y": 334,
     "stato": "visitato",
     "testo": "La dimora di Strahd. Il gruppo vi è stato ospite: ha liberato Emil Toranescu e Patrina, e trovato la tomba di San Markovia."
    },
    {
     "nome": "Vallaki",
-    "x": 440,
-    "y": 305,
+    "x": 409,
+    "y": 224,
     "stato": "visitato",
     "testo": "La città del barone Vargas Vallakovich. Qui il gruppo ha la sua casa, nel quartiere mercantile. Fuori dalle mura si accampavano i genitori vistani della bambina scomparsa.",
     "mappa": "img/mappe/vallaki.jpg"
    },
    {
     "nome": "Isola Fantasma",
-    "x": 282,
-    "y": 240,
+    "x": 440,
+    "y": 146,
     "stato": "visitato",
     "testo": "Al centro del lago Zarovich. Sotto l'isola c'è un tempio netherese con cerchi di teletrasporto attivi per Vallaki e Barovia. All'uscita Strahd ha fatto la sua offerta."
    },
    {
     "nome": "Caverna di Meredit",
-    "x": 470,
-    "y": 455,
+    "x": 427,
+    "y": 305,
     "stato": "visitato",
     "testo": "Nella Foresta di Svalich, a sud di Vallaki. Qui Meredit ha creato il Cavaliere della Morte e Haidar è caduto."
    },
    {
     "nome": "Campo vistano di Luvash",
-    "x": 355,
-    "y": 500,
+    "x": 370,
+    "y": 344,
     "stato": "visitato",
     "testo": "Su una collina vicino al fiume, a sud di Vallaki. Qui il gruppo ha aiutato Patrina contro gli elfi del crepuscolo, poi è stato cacciato."
    },
    {
     "nome": "Berez",
-    "x": 405,
-    "y": 585,
+    "x": 332,
+    "y": 399,
     "stato": "noto",
     "testo": "Villaggio a sud di Vallaki, raso al suolo da Strahd durante la conquista. Il suo cerchio di teletrasporto sull'isola è distrutto."
    },
    {
     "nome": "Fortezza del Drago d'Argento",
-    "x": 560,
-    "y": 560,
+    "x": 279,
+    "y": 366,
     "stato": "noto",
     "testo": "La fortezza dell'Ordine del Drago d'Argento, vista nella visione del frammento d'ambra. Si trova a sud: la posizione esatta è ancora da scoprire."
+   },
+   {
+    "nome": "Krezk",
+    "x": 44,
+    "y": 194,
+    "stato": "noto",
+    "testo": "Città monastica isolata da decenni. Il suo cerchio di teletrasporto sull'isola è distrutto. Si trova all'estremo ovest della valle, lungo la Old Svalich Road."
    }
   ],
   "altrove": [
-   {
-    "nome": "Krezk",
-    "testo": "Città monastica isolata da decenni. Il suo cerchio di teletrasporto sull'isola è distrutto."
-   },
    {
     "nome": "Collina di Yester",
     "testo": "Un popolo barbaro vi combatté finché il Conte non lo sterminò; oggi è abitata dai druidi."
