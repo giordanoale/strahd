@@ -71,6 +71,23 @@
    ]
   },
   {
+   "nome": "Korrath Tuononero",
+   "altroNome": "",
+   "giocatore": "Alessandro",
+   "razza": "Goliath (ascendenza del Gigante di Pietra)",
+   "classe": "Barbaro, Via del Berserker",
+   "livello": "",
+   "stato": "In vita",
+   "immagine": "",
+   "descrizione": "Nato tra le vette dello Spuntone del Mondo, è stato mercenario delle Sammarth's Swords di \"Mad\" Madreth Dorl. Dopo un massacro ai confini di Impiltur la compagnia ha tentato di ucciderlo in un'imboscata: lui li ha uccisi tutti ed è fuggito verso Neverwinter, con una taglia sulla testa.",
+   "tratti": [
+    "Background: Soldato. Allineamento: Neutrale Malvagio",
+    "Brandisce **Mordifaccia**, un'ascia bipenne +1 strappata a un ex compagno d'armi, con il simbolo semi-scalfito delle Sammarth's Swords",
+    "Ideale: \"Solo i forti hanno il diritto di decidere cosa succede ai deboli\"",
+    "Non riesce a lasciare in vita un avversario che lo ha davvero messo alla prova"
+   ]
+  },
+  {
    "nome": "Haidar",
    "altroNome": "",
    "giocatore": "",
