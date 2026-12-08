@@ -45,12 +45,12 @@
   {
    "nome": "Hanzo",
    "altroNome": "",
-   "giocatore": "",
+   "giocatore": "Diego",
    "razza": "",
-   "classe": "",
+   "classe": "Monaco",
    "livello": "",
    "stato": "In vita",
-   "immagine": "",
+   "immagine": "img/party/hanzo.jpg",
    "descrizione": "Al Bacio della Strega ha affrontato Boris: ha perso, ma si è guadagnato un po' di rispetto.",
    "tratti": [
     "Dall'osservatorio della Torre Arcana ha visto la stella cadente dividersi in tre"
