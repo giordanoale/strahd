@@ -59,12 +59,12 @@
   {
    "nome": "Iskandar",
    "altroNome": "",
-   "giocatore": "",
+   "giocatore": "Arif",
    "razza": "",
    "classe": "Warlock",
    "livello": "",
    "stato": "In vita",
-   "immagine": "",
+   "immagine": "img/party/iskandar.jpg",
    "descrizione": "Nato dalla maschera di Haidar nel corpo di un cittadino di Vallaki. Porta il simbolo di Tharizdun e sente nella testa la voce di Haidar.",
    "tratti": [
     "Vuole lasciare la valle e uccidere il vampiro Kas"
