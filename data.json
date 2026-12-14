@@ -2,8 +2,8 @@
  "aggiornato": "14 dicembre 2026",
  "ultimaSessione": "13 dicembre 2026",
  "scadenza": {
-  "giorni": 14,
-  "testo": "giorni di gioco rimasti, su 28, per rispondere all'offerta di Strahd",
+  "giorni": 16,
+  "testo": "giorni di gioco rimasti, su 30, per rispondere all'offerta di Strahd",
   "dal": "20/11"
  },
  "storia": [
@@ -123,7 +123,7 @@
   [
    "20/11",
    "L'offerta di Strahd: tre teste in cambio dell'uscita da Barovia",
-   "Scadenza 28 giorni; il gruppo è diviso"
+   "Scadenza 30 giorni; il gruppo è diviso"
   ],
   [
    "20/11",
