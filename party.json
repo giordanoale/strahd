@@ -2,53 +2,6 @@
  "nota": "Per aggiungere un ritratto: metti l'immagine in img/party/ e scrivi il percorso nel campo \"immagine\". I campi vuoti non vengono mostrati.",
  "membri": [
   {
-   "nome": "Merrits",
-   "altroNome": "Feuni Floris",
-   "giocatore": "",
-   "razza": "",
-   "classe": "",
-   "livello": "",
-   "stato": "In vita",
-   "immagine": "",
-   "descrizione": "Si è presentato a tutti come Merrits per prudenza; il suo vero nome è Feuni Floris. Kian è il suo tutore.",
-   "tratti": [
-    "Ha un famiglio, che ha trovato le tracce della bambina scomparsa",
-    "Ha portato il teschio del drago d'argento alla chiesa del villaggio di Barovia",
-    "Si è presentato a Sir Godfrey con il suo vero nome e gli ha rivelato di aver salvato il teschio di Argynvost",
-    "È entrato nella Torre Arcana di Vallaki come membro a pieno titolo e porta le vesti blu"
-   ]
-  },
-  {
-   "nome": "Kian",
-   "altroNome": "",
-   "giocatore": "",
-   "razza": "",
-   "classe": "",
-   "livello": "",
-   "stato": "In vita",
-   "immagine": "",
-   "descrizione": "Il tutore di Merrits, che si occupa della sua crescita.",
-   "tratti": [
-    "Ha riportato in vita quattro Vistani del clan di Luvash",
-    "Custodisce la statuetta sacra lasciata da Padre Lucian"
-   ]
-  },
-  {
-   "nome": "Vaelen",
-   "altroNome": "",
-   "giocatore": "",
-   "razza": "",
-   "classe": "",
-   "livello": "",
-   "stato": "In rigenerazione",
-   "immagine": "",
-   "descrizione": "Ha rallentato il Cavaliere della Morte per far fuggire il gruppo e il suo corpo è stato maciullato. Dal suo occhio si sta rigenerando: ora ha testa, collo, braccia e parte del petto.",
-   "tratti": [
-    "Porta il Teschio Maledetto, che assorbe le anime; il legame non si può spezzare",
-    "Ha fatto un patto con un demilich: nove anime in cambio di parte del suo potere"
-   ]
-  },
-  {
    "nome": "Hanzo",
    "altroNome": "",
    "giocatore": "Diego",
@@ -79,6 +32,21 @@
    ]
   },
   {
+   "nome": "Kian",
+   "altroNome": "",
+   "giocatore": "",
+   "razza": "",
+   "classe": "",
+   "livello": "",
+   "stato": "In vita",
+   "immagine": "",
+   "descrizione": "Il tutore di Merrits, che si occupa della sua crescita.",
+   "tratti": [
+    "Ha riportato in vita quattro Vistani del clan di Luvash",
+    "Custodisce la statuetta sacra lasciata da Padre Lucian"
+   ]
+  },
+  {
    "nome": "Korrath Tuononero",
    "altroNome": "",
    "giocatore": "Alessandro",
@@ -97,16 +65,36 @@
    ]
   },
   {
-   "nome": "Haidar",
+   "nome": "Merrits",
+   "altroNome": "Feuni Floris",
+   "giocatore": "",
+   "razza": "",
+   "classe": "",
+   "livello": "",
+   "stato": "In vita",
+   "immagine": "",
+   "descrizione": "Si è presentato a tutti come Merrits per prudenza; il suo vero nome è Feuni Floris. Kian è il suo tutore.",
+   "tratti": [
+    "Ha un famiglio, che ha trovato le tracce della bambina scomparsa",
+    "Ha portato il teschio del drago d'argento alla chiesa del villaggio di Barovia",
+    "Si è presentato a Sir Godfrey con il suo vero nome e gli ha rivelato di aver salvato il teschio di Argynvost",
+    "È entrato nella Torre Arcana di Vallaki come membro a pieno titolo e porta le vesti blu"
+   ]
+  },
+  {
+   "nome": "Vaelen",
    "altroNome": "",
    "giocatore": "",
    "razza": "",
    "classe": "",
    "livello": "",
-   "stato": "Caduto",
+   "stato": "In rigenerazione",
    "immagine": "",
-   "descrizione": "Ucciso dal Cavaliere della Morte di Meredit nella Foresta di Svalich. Il funerale è stato celebrato con Padre Lucian. La sua anima era rimasta nella maschera da cui è nato Iskandar.",
-   "tratti": []
+   "descrizione": "Ha rallentato il Cavaliere della Morte per far fuggire il gruppo e il suo corpo è stato maciullato. Dal suo occhio si sta rigenerando: ora ha testa, collo, braccia e parte del petto.",
+   "tratti": [
+    "Porta il Teschio Maledetto, che assorbe le anime; il legame non si può spezzare",
+    "Ha fatto un patto con un demilich: nove anime in cambio di parte del suo potere"
+   ]
   }
  ]
 }
