@@ -321,7 +321,8 @@ footer { padding: 32px 0 48px; color: var(--nebbia); font-size: 15px; }
   }
 
   function caricaParty(p) {
-    $("party-lista").innerHTML = p.membri.map(function (m) {
+    var membri = p.membri.filter(function (m) { return m.stato !== "Caduto"; }).sort(function (x, y) { return x.nome.localeCompare(y.nome, "it", { sensitivity: "base" }); });
+    $("party-lista").innerHTML = membri.map(function (m) {
       var st = m.stato === "In vita" ? "stato-vita" : (m.stato === "Caduto" ? "stato-caduto" : "stato-altro");
       var foto = m.immagine ? '<img src="' + esc(m.immagine) + '" alt="Ritratto di ' + esc(m.nome) + '" loading="lazy">' : '<span class="iniziale" aria-hidden="true">' + esc(m.nome.charAt(0)) + '</span>';
       var schede = [["Razza", m.razza], ["Classe", m.classe], ["Livello", m.livello], ["Giocatore", m.giocatore]].filter(function (x) { return x[1]; })
