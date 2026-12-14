@@ -36,7 +36,7 @@
     "x": 409,
     "y": 224,
     "stato": "visitato",
-    "testo": "La città del barone Vargas Vallakovich. Qui il gruppo ha la sua casa, nel quartiere mercantile. Fuori dalle mura si accampavano i genitori vistani della bambina scomparsa.",
+    "testo": "La città del barone Vargas Vallakovich. Qui il gruppo ha la sua casa, nel quartiere mercantile. Fuori dalle mura si accampavano i genitori vistani della bambina scomparsa. Qui il gruppo ha incontrato Van Richten, nella casa con la croce rossa.",
     "mappa": "img/mappe/vallaki.jpg"
    },
    {
@@ -80,6 +80,13 @@
     "y": 194,
     "stato": "noto",
     "testo": "Città monastica isolata da decenni. Il suo cerchio di teletrasporto sull'isola è distrutto. Si trova all'estremo ovest della valle, lungo la Old Svalich Road."
+   },
+   {
+    "nome": "Miniere",
+    "x": 445,
+    "y": 75,
+    "stato": "visitato",
+    "testo": "A nord di Vallaki, nella foresta di Svalich: circa sei ore di marcia costeggiando il lago. All'ingresso della caverna il gruppo ha sconfitto due troll mutati. La posizione sulla carta è approssimativa."
    }
   ],
   "altrove": [
