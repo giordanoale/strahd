@@ -13,7 +13,8 @@
    "descrizione": "Si è presentato a tutti come Merrits per prudenza; il suo vero nome è Feuni Floris. Kian è il suo tutore.",
    "tratti": [
     "Ha un famiglio, che ha trovato le tracce della bambina scomparsa",
-    "Ha portato il teschio del drago d'argento alla chiesa del villaggio di Barovia"
+    "Ha portato il teschio del drago d'argento alla chiesa del villaggio di Barovia",
+    "Si è presentato a Sir Godfrey con il suo vero nome e gli ha rivelato di aver salvato il teschio di Argynvost"
    ]
   },
   {
@@ -26,7 +27,9 @@
    "stato": "In vita",
    "immagine": "",
    "descrizione": "Il tutore di Merrits, che si occupa della sua crescita.",
-   "tratti": []
+   "tratti": [
+    "Ha riportato in vita quattro Vistani del clan di Luvash"
+   ]
   },
   {
    "nome": "Vaelen",

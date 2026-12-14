@@ -14,7 +14,7 @@
  ],
  "carta": {
   "titolo": "La valle di Barovia",
-  "nota": "Carta disegnata per il diario a partire dalla mappa che ci ha dato il master: le distanze sono indicative. Caverna di Meredit, campo di Luvash, Berez e la fortezza del Drago d'Argento sono segnati solo in modo approssimativo, a sud di Vallaki.",
+  "nota": "Carta disegnata per il diario a partire dalla mappa che ci ha dato il master: le distanze sono indicative. Caverna di Meredit, campo di Luvash, Berez e Argynvostholt sono segnati solo in modo approssimativo, a sud di Vallaki.",
   "luoghi": [
    {
     "nome": "Villaggio di Barovia",
@@ -58,7 +58,7 @@
     "x": 370,
     "y": 344,
     "stato": "visitato",
-    "testo": "Su una collina vicino al fiume, a sud di Vallaki. Qui il gruppo ha aiutato Patrina contro gli elfi del crepuscolo, poi è stato cacciato."
+    "testo": "Su una collina vicino al fiume Luna, sulla riva est, a sud di Vallaki. Qui il gruppo ha aiutato Patrina contro gli elfi del crepuscolo, poi è stato cacciato. Merrits e Kian vi hanno riportato in vita quattro Vistani."
    },
    {
     "nome": "Berez",
@@ -68,11 +68,11 @@
     "testo": "Villaggio a sud di Vallaki, raso al suolo da Strahd durante la conquista. Il suo cerchio di teletrasporto sull'isola è distrutto."
    },
    {
-    "nome": "Fortezza del Drago d'Argento",
+    "nome": "Argynvostholt",
     "x": 279,
     "y": 366,
-    "stato": "noto",
-    "testo": "La fortezza dell'Ordine del Drago d'Argento, vista nella visione del frammento d'ambra. Si trova a sud: la posizione esatta è ancora da scoprire."
+    "stato": "visitato",
+    "testo": "La fortezza dell'Ordine del Drago d'Argento, a ovest del fiume Luna, in mezzo a una prateria. È presidiata da una ventina di cavalieri revenant. Qui c'è il secondo frammento d'ambra; il gruppo l'ha assaltata con l'aiuto di Sir Godfrey."
    },
    {
     "nome": "Krezk",
@@ -89,7 +89,7 @@
    },
    {
     "nome": "Tempio d'Ambra",
-    "testo": "Il tempio nella neve della visione: vuole essere riaperto."
+    "testo": "Il tempio nella neve della visione: un luogo antichissimo, il più pericoloso della valle. Il suo potere ha reso Strahd ciò che è. La chiave è spezzata in tre frammenti d'ambra."
    },
    {
     "nome": "La stella di Hanzo",

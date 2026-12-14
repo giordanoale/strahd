@@ -1,6 +1,6 @@
 {
- "aggiornato": "5 dicembre 2026",
- "ultimaSessione": "4 dicembre 2026",
+ "aggiornato": "14 dicembre 2026",
+ "ultimaSessione": "7 dicembre 2026",
  "scadenza": {
   "giorni": 21,
   "testo": "giorni di gioco rimasti, su 28, per rispondere all'offerta di Strahd",
@@ -34,6 +34,10 @@
   {
    "titolo": "Meredit e il Cavaliere della Morte",
    "testo": "Il gruppo ha comprato casa nel quartiere mercantile di Vallaki e ha guarito Suthar da una maledizione vistana. Partito per cercare le ossa di Sant'Andral e la bambina scomparsa, nella Foresta di Svalich ha trovato la negromante Meredit, che con le ossa aveva creato un Cavaliere della Morte. Meredit ha colpito Haidar con un Raggio di morte e il Cavaliere lo ha ucciso; il gruppo è fuggito, mentre il corpo maciullato di Vaelen iniziava a rigenerarsi. Il gruppo ha scoperto che un pescatore aveva affogato la bambina e lo ha consegnato ai Vistani; ha trovato anche dei documenti con i bersagli da colpire a Vallaki. Tornato in città, ha avvisato Victor e ha celebrato con Padre Lucian il funerale di Haidar."
+  },
+  {
+   "titolo": "Iskandar e il campo di Luvash",
+   "testo": "Dalla maschera di Haidar, indossata da un cittadino di Vallaki, è nato Iskandar, un warlock di Tharizdun che ha ucciso la famiglia dell'uomo e si è unito al gruppo. In città il gruppo ha saputo della famiglia Wachter, ha studiato in biblioteca la storia della valle e alla Torre Arcana ha scoperto che la fortezza della visione è quella dell'Ordine del Drago d'Argento, il cui drago si chiamava Argynvost. Partito verso sud, ha incontrato Patrina Velikovna, che gli ha rivelato che il Tempio d'Ambra vuole essere riaperto. Al campo vistano di Luvash il gruppo ha ricevuto 600 mo per aver vendicato Arabelle, poi all'alba ha aiutato in segreto Patrina a sterminare gli elfi del crepuscolo fingendo di combatterla, finché i Vistani lo hanno cacciato."
   }
  ],
  "momenti": [
@@ -181,6 +185,41 @@
    "4/12",
    "Patrina stermina gli elfi del crepuscolo",
    "Il gruppo finge di combatterla e diventa suo alleato; i Vistani lo cacciano"
+  ],
+  [
+   "7/12",
+   "Merrits e Kian riportano in vita quattro Vistani",
+   "Il clan di Luvash riconsidera l'invito per loro due; il quinto corpo attende il loro ritorno"
+  ],
+  [
+   "7/12",
+   "Patrina prende possesso del corpo di una giovane Vistana",
+   "Recupera i suoi poteri; dà al gruppo una piuma per contattarla"
+  ],
+  [
+   "7/12",
+   "Patrina: la chiave del Tempio d'Ambra è spezzata in tre frammenti",
+   "Il secondo è ad Argynvostholt; il potere del Tempio ha reso Strahd ciò che è"
+  ],
+  [
+   "7/12",
+   "San Markovia ritira il suo favore",
+   "Il femore diventa un'arma +0 per le uccisioni al campo vistano"
+  ],
+  [
+   "7/12",
+   "Sir Godfrey si allea con il gruppo",
+   "Il gruppo ha salvato il teschio di Argynvost; per riportare alla ragione i cavalieri bisogna fermare Sir Vladimir"
+  ],
+  [
+   "7/12",
+   "Inizia l'assalto ad Argynvostholt",
+   "Quattro cavalieri revenant all'ingresso; uno cade nei primi scambi"
+  ],
+  [
+   "7/12",
+   "Lite sul femore di San Markovia",
+   "Darlo a Padre Lucian o corromperlo con un rituale: si deciderà a Vallaki"
   ]
  ],
  "persone": [
@@ -215,10 +254,16 @@
    "Liberato; il suo nome può evitare un attacco dei Mannari"
   ],
   [
+   "Sir Godfrey",
+   "Cavaliere revenant dell'Ordine del Drago d'Argento",
+   "Alleato",
+   "Sorvegliava la strada per Argynvostholt per tenere lontani i curiosi. Con una Zona di verità ha confermato che il gruppo ha salvato il teschio di Argynvost. Ha giurato di non attaccare mai i suoi fratelli dell'ordine, ma cura il gruppo durante l'assalto e lo aiuterà se il forte sarà liberato. Vorrebbe ritrovare anche il corpo del suo signore"
+  ],
+  [
    "San Markovia",
    "Spirito della Santa",
-   "Alleato",
-   "Ha dato al gruppo il suo femore, diventato un'arma"
+   "Neutrale",
+   "Ha dato al gruppo il suo femore, diventato un'arma. Il 7/12 ha ritirato il suo favore per le uccisioni al campo vistano: ora il femore è un'arma +0 e può dare svantaggio contro i malvagi. Potrebbe tornare a parlare se il gruppo compirà davvero del bene"
   ],
   [
    "Ezmerelda d'Avenir",
@@ -258,9 +303,9 @@
   ],
   [
    "Patrina Velikovna",
-   "Banshee nel corpo di una progenie vampirica, che si sta sgretolando",
+   "Banshee che ora possiede il corpo di una giovane Vistana",
    "Alleato",
-   "Conosce i segreti della valle e del Tempio d'Ambra. Il gruppo l'ha aiutata a sterminare gli elfi del crepuscolo, il suo vecchio clan che la lapidò perché stava per sposare Strahd, fingendo di combatterla. Ha portato via suo fratello e una Vistana"
+   "Conosce i segreti della valle e del Tempio d'Ambra. Il gruppo l'ha aiutata a sterminare gli elfi del crepuscolo, il suo vecchio clan che la lapidò perché stava per sposare Strahd, fingendo di combatterla. Il 7/12 ha impiantato una gemma runica nel petto di una giovane Vistana e ne ha preso il corpo, riprendendo l'aspetto elfico di un tempo e parte dei suoi poteri. Ha portato via il fratello Kasimir. Ha dato al gruppo un diamante nero da 5.000 mo, una gemma elementale e una piuma per mandarle un messaggio quando troverà il secondo frammento d'ambra. Della sorte di Vallaki non le importa"
   ],
   [
    "Madame Eva",
@@ -273,6 +318,12 @@
    "Cacciatore che dà fastidio a Strahd",
    "Neutrale",
    "Non ancora incontrato; Strahd vuole la sua testa. Il gruppo vuole parlarci"
+  ],
+  [
+   "Kasimir Velikov",
+   "Fratello di Patrina, elfo del crepuscolo",
+   "Neutrale",
+   "Risparmiato da Patrina, che lo ha portato via trattenuto dalla magia per parlargli in privato"
   ],
   [
    "Nikolay",
@@ -296,7 +347,7 @@
    "Luvash",
    "Capo del clan vistano stanziale a sud di Vallaki, ostile al clan di Madame Eva",
    "Neutrale",
-   "Ha ricompensato il gruppo con 600 mo per il pescatore. Durante l'attacco all'alba, confuso da un incantesimo, ha ferito Arrigal. Poi il suo clan ha cacciato il gruppo dall'accampamento"
+   "Ha ricompensato il gruppo con 600 mo per il pescatore. Durante l'attacco all'alba, confuso da un incantesimo, ha ferito Arrigal. Poi il suo clan ha cacciato il gruppo dall'accampamento. Dopo che Merrits e Kian hanno riportato in vita quattro Vistani, il clan ha riconsiderato l'invito al campo per loro due e aspetta il loro ritorno per il quinto corpo"
   ],
   [
    "Arrigal",
@@ -320,7 +371,7 @@
    "Elfi del crepuscolo",
    "Il vecchio clan di Patrina, al campo di Luvash",
    "Neutrale",
-   "Quasi tutti uccisi da Patrina; il fratello di Patrina è stato portato via da lei"
+   "Quasi tutti uccisi da Patrina; il fratello di Patrina, Kasimir, è stato portato via da lei"
   ],
   [
    "Barone Vargas Vallakovich",
@@ -345,6 +396,12 @@
    "Capo della famiglia Wachter, nobili antichi e rivali del barone",
    "Ambiguo",
    "Non ancora incontrata. Si dice che sia alleata del Conte. Nella lista di Meredit il suo nome era senza la scritta «uccidi»"
+  ],
+  [
+   "Sir Vladimir Horngaard",
+   "Comandante dell'Ordine del Drago d'Argento, revenant",
+   "Ostile",
+   "Accecato dalla vendetta contro Strahd, attacca chiunque. Sir Godfrey, con cui ha un passato intimo, vuole parlargli: va indebolito senza essere distrutto"
   ],
   [
    "Strahd von Zarovich",
@@ -411,61 +468,72 @@
    "Abitante dei dintorni del lago",
    "Ostile",
    "Ha rapito e affogato Arabelle; il gruppo lo ha consegnato ai Vistani, che lo hanno bruciato vivo durante la festa"
+  ],
+  [
+   "Cavalieri revenant",
+   "I fratelli dell'Ordine del Drago d'Argento ad Argynvostholt, una ventina",
+   "Ostile",
+   "Impazziti per la vendetta, attaccano chiunque si avvicini al forte e tornano sempre in vita. Il gruppo ne ha affrontati quattro all'ingresso"
+  ],
+  [
+   "Branco di nosferatu",
+   "Progenie vampiriche alate della foresta",
+   "Ostile",
+   "Attirate dalle luci, hanno assalito il gruppo di notte lungo la strada per Argynvostholt"
   ]
  ],
  "ultima": {
-  "intro": "Dalla maschera di Haidar è nato **Iskandar**, un nuovo e inquietante compagno. Dopo un giorno di ricerche a Vallaki il gruppo ha scoperto dove si trovava la **fortezza dell'Ordine del Drago d'Argento** ed è partito verso sud. Al campo vistano di Luvash ha aiutato in segreto **Patrina Velikovna** a vendicarsi degli elfi del crepuscolo, diventando sua alleata.",
+  "intro": "Dopo l'attacco al campo di Luvash, Merrits e Kian hanno riportato in vita quattro Vistani e **Patrina** ha preso un nuovo corpo, affidando al gruppo la ricerca del **secondo frammento d'ambra**. Il gruppo ha attraversato il fiume Luna, si è alleato con il revenant **Sir Godfrey** e ha iniziato l'assalto ad **Argynvostholt**, la fortezza dell'Ordine del Drago d'Argento.",
   "capitoli": [
    {
-    "titolo": "La maschera di Haidar",
-    "testo": "L'anima di Haidar era rimasta nella sua maschera: chi la indossa viene posseduto, la sua anima si addormenta e ne acquisisce i poteri. Dopo una lunga discussione il gruppo l'ha fatta indossare a un passante scelto a caso, un cittadino di Vallaki padre di famiglia. Avvolto da fiamme nere, l'uomo è diventato **Iskandar**, un warlock che porta il simbolo di **Tharizdun**, il dio incatenato da tutte le altre divinità, e che sente nella sua testa la voce di Haidar. Iskandar vuole lasciare la valle e uccidere **Kas**, un vampiro prigioniero di un altro dominio del terrore, forse potente quanto Strahd. Poco dopo ha ucciso ritualmente la moglie e i figli dell'uomo come offerta al suo dio, e si è unito al gruppo. Intanto Vaelen continua a rigenerarsi: dalla testa sono ricresciuti il collo, le braccia e parte del petto."
+    "titolo": "I Vistani riportati in vita",
+    "testo": "Sui corpi di cinque Vistani morti nell'attacco, Merrits ha lanciato Riposo inviolato e Kian ne ha riportati in vita **quattro**, con tutti gli slot che gli restavano. Per i componenti del rituale servivano diamanti per circa mille monete d'oro: Merrits ha offerto 200 mo, i Vistani hanno messo le gemme. Gli altri morti, più lontani, avevano già perso l'anima nel teschio. Il quinto corpo resterà intatto per **10 giorni**: il gruppo ha promesso di tornare dopo la fortezza. Sorpresi da un potere così raro a Barovia, i Vistani hanno detto che riconsidereranno l'invito al campo per Merrits e Kian, e li aspettano."
    },
    {
-    "titolo": "La famiglia Wachter",
-    "testo": "Al Bacio della Strega il gruppo ha ritrovato Suthar, che ha ripreso in spalla il suo vecchio spadone. Suthar ha parlato della **famiglia Wachter**: nobili antichi e potenti quasi quanto la famiglia del barone, con cui si sono alternati al governo di Vallaki, giudicando ogni suo errore. Sono ricchi e pericolosi, e si dice che siano alleati del Conte, ma nessuno ha mai osato accusarli. Secondo Suthar, senza un nome e un po' di prestigio Lady Fiona Wachter non riceverà mai il gruppo. Nei documenti trovati nella grotta di Meredit, i nomi di Padre Lucian e di Lady Wachter erano gli unici senza la scritta «uccidi»."
-   },
-   {
-    "titolo": "In biblioteca",
-    "testo": "Nella biblioteca cittadina, con una tessera da una moneta d'argento valida un anno, sono stati consultati quattro tomi sulla storia della valle.",
+    "titolo": "Il nuovo corpo di Patrina",
+    "testo": "Nella foresta Patrina aspettava con il fratello **Kasimir**, trattenuto dalla magia, e una giovane Vistana svenuta. Ha spinto una gemma runica nel petto della ragazza, lasciandole un tatuaggio runico; il vecchio corpo di progenie si è sgretolato e lo spirito della banshee è entrato nella Vistana. Ora ha gli occhi viola e l'aspetto di un'elfa, quello di un tempo, e i suoi poteri stanno tornando. Del destino di Vallaki non le importa: a Barovia, dice, le anime ritornano sempre.",
     "lista": [
-     "**Berez:** fu tra le prime città a resistere al Conte quando era ancora umano. Strahd la distrusse, uccidendo il re e tutti gli abitanti.",
-     "**Ordine del Drago d'Argento:** un ordine di cavalieri, sostenuto da un ricco nobile della valle, aveva una fortezza non lontano da Vallaki, forse a sud o a sud-ovest. I racconti fanno pensare che un tempo le nebbie non ci fossero.",
-     "**Monti Baratok e Ghakis:** sempre innevati e letali, abitati da manticore; il Ghakis è la vetta più alta della valle. Anche in quota c'è la nebbia.",
-     "**Collina di Yester:** un popolo barbaro vi combatté finché il Conte non lo sterminò. Oggi è abitata dai druidi, nell'ovest ancora inesplorato."
+     "**Il Tempio d'Ambra:** un luogo antichissimo del multiverso. Il potere che il Conte vi ha trovato lo ha reso ciò che è. È il luogo più pericoloso di questo piano, più delle vette.",
+     "**La chiave:** era custodita nel Tempio, poi è stata presa e spezzata in **tre frammenti** che si richiamano a vicenda per accelerarne la riapertura. Il secondo è in un forte poco lontano.",
+     "**La piuma:** Patrina ne ha data una al gruppo. Concentrandosi su di essa si può mandarle un messaggio: va contattata quando il gruppo troverà il secondo frammento.",
+     "**Ricompensa:** un **diamante nero da 5.000 mo** e una **gemma elementale** che, spezzata al suolo, evoca un elementale del gelo. Il bottino va diviso, contando anche Vaelen.",
+     "**Polvere di progenie:** il gruppo ne ha raccolto una fiala dal vecchio corpo di Patrina. Vale poco, ma potrebbe servire per creare oggetti."
     ]
    },
    {
-    "titolo": "La Torre Arcana",
-    "testo": "La sera il gruppo è tornato alla Torre Arcana, lasciando armi e oggetti all'ingresso. Victor ha riferito che l'arcimago ha ascoltato l'allarme sull'attacco a Vallaki, ma per ora non interverrà. Ha confermato che la fortezza della visione è quella dell'Ordine del Drago d'Argento e che il drago si chiamava **Argynvost**, morto da secoli; il tempio nella neve invece gli è sconosciuto.",
+    "titolo": "Oltre il fiume Luna",
+    "testo": "Invece di risalire la strada principale per due giorni, il gruppo ha tagliato attraversando il **fiume Luna**, largo una trentina di metri, camminando sull'acqua: mezza giornata di viaggio. Il carro è rimasto nascosto sotto rami e foglie vicino al fiume, il cavallo è venuto con il gruppo. Per la prima volta il gruppo è andato a ovest. Prima della traversata ha fatto un riposo lungo."
+   },
+   {
+    "titolo": "Il favore perduto",
+    "testo": "Quando Merrits ha chiesto il femore, **San Markovia** ha parlato: nulla giustifica un omicidio, e riportare in vita chi si è ucciso con le proprie mani lo rende anche peggiore. Il gruppo ha perso il suo favore: **ora il femore è un'arma +0** e può dare svantaggio contro i malvagi. La Santa ha lasciato intendere che, se il gruppo compirà davvero del bene, potrebbe tornare a parlare."
+   },
+   {
+    "titolo": "I nosferatu",
+    "testo": "Viaggiando di notte con le luci accese, il gruppo è stato assalito dall'alto da un branco di **nosferatu**, progenie vampiriche alate. Senza tempo per combattere, è fuggito subendo graffi e morsi, ha fatto perdere le proprie tracce e si è curato con un riposo breve, a un'ora dal forte."
+   },
+   {
+    "titolo": "Sir Godfrey",
+    "testo": "Sulla strada aspettava una figura in armatura con gli occhi rossi e lo stemma del drago d'argento: **Sir Godfrey**, cavaliere revenant dell'Ordine fondato da **Argynvost**. Merrits si è presentato come Feuni Floris e gli ha detto di aver salvato il **teschio di Argynvost**, trovato alle spalle del trono del Conte; Godfrey lo ha verificato con una Zona di verità. Lui e i suoi fratelli morirono combattendo Strahd secoli fa e tornarono per vendetta, ma solo lui è rimasto fedele al suo giuramento: gli altri attaccano chiunque e, se uccisi, dopo qualche settimana ritornano.",
     "lista": [
-     "**Pergamena di quarto livello:** costa 2.000 mo, ma Victor può chiedere uno sconto a 1.700 mo. Chi non è membro della Torre non può trascrivere dai suoi libri.",
-     "**Entrare nella Torre:** servono una donazione di 500 mo o di un oggetto non comune, un garante e un test arcano. Victor farebbe da garante solo in caso di urgenza.",
-     "**Il telescopio:** dall'osservatorio in cima alla Torre Hanzo ha visto la stella cadente dividersi in tre. Un frammento è caduto nella Foresta di Svalich, a 2-3 giorni da Vallaki; uno a est; uno verso i Monti Ghakis, a un mese di viaggio."
+     "**Il piano:** raggiungere la sala delle udienze del drago e affrontare il comandante, **Sir Vladimir Horngaard**, indebolendolo senza distruggerlo, così che Godfrey possa parlargli. Riportare il teschio al forte potrebbe far ritrovare la ragione ai cavalieri.",
+     "**L'aiuto di Godfrey:** per giuramento non può attaccare i fratelli dell'ordine, ma cura il gruppo. Se il forte verrà liberato non sarà più ostile, e lui aiuterà il gruppo come potrà.",
+     "**Le difese:** una ventina di revenant, baliste sul lato nord che al buio colpiscono entro una quarantina di metri, un fossato con lance avvelenate, l'ala est crollata e 100 metri di prateria intorno. Fuori dal forte c'è una statua di drago alta 12 metri.",
+     "**Il frammento:** Godfrey non sa nulla del frammento d'ambra nel forte; forse lo sapeva Argynvost."
     ]
    },
    {
-    "titolo": "Verso sud",
-    "testo": "La mattina dopo il gruppo ha votato 3 a 2 di andare prima a sud, dove si trovano il campo vistano e la fortezza del Drago d'Argento, rimandando la ricerca della stella. Con una colletta ha comprato una pergamena di **Invisibilità** da 300 mo, ora trascritta nel libro degli incantesimi. Poi è partito sul carro lungo la strada principale."
+    "titolo": "L'assalto ad Argynvostholt",
+    "testo": "Il gruppo ha attraversato la prateria nell'oscurità magica creata da un folletto evocato, inciampando nelle ossa di un vecchio campo di battaglia. Due compagni sono usciti per un attimo dall'ombra e una balista ha colpito: 26 danni. All'ingresso sono arrivati **quattro cavalieri revenant** in armatura completa, con colpi radiosi. Il gruppo li ha rallentati con Lentezza, ha fatto piovere fuoco dall'abisso e ne ha abbattuto **uno**. Korrath è andato a terra e Kian lo ha rialzato; poi Kian ha bruciato i non morti vicini, spaventando il cavaliere più ferito. Sir Godfrey curava il gruppo da dietro. Lo scontro continuava."
    },
    {
-    "titolo": "Patrina",
-    "testo": "Lungo la strada **Patrina Velikovna** è scesa dal cielo su due ali nere: il corpo di progenie vampirica che possiede si sta sgretolando. Ha percepito il **frammento d'ambra**, che nello zaino batte come un cuore: il **Tempio d'Ambra** vuole essere riaperto, ed è il luogo più importante e più pericoloso della valle. Secondo lei il frammento ha scelto il gruppo e forse lo condurrà ad altri frammenti. In cambio della sua alleanza e dei segreti della valle, Patrina ha chiesto aiuto per vendicarsi del suo vecchio clan, gli **elfi del crepuscolo**, che la lapidarono perché stava per sposare Strahd. Per punirli il Conte aveva già mandato Rahadin a uccidere le donne e i bambini del clan e a tagliare le orecchie agli uomini. Patrina avrebbe risparmiato solo il fratello, un codardo. Il gruppo ha accettato di tenere a bada i Vistani, cercando di causare meno morti possibile."
-   },
-   {
-    "titolo": "Il clan di Luvash",
-    "testo": "Il campo, su una collina vicino al fiume, ospita il clan vistano di **Luvash**: una trentina di Vistani armati e una dozzina di elfi del crepuscolo dalle orecchie mozzate, tutti uomini. Il clan è stanziale e ostile a quello di Madame Eva. Luvash ha accolto il gruppo per aver vendicato la famiglia di **Arabelle**: durante la festa il pescatore è stato bruciato vivo sul falò.",
+    "titolo": "La lite sul femore",
+    "testo": "Più tardi, nel Rifugio, il femore di San Markovia è stato preso a un compagno senza permesso, «in prestito». Ne è nata una zuffa così caotica che il Rifugio si è dissolto. Il gruppo ha deciso che, per punizione, il colpevole dormirà fuori.",
     "lista": [
-     "**Ricompensa:** un oggetto a scelta dal carro di Luvash. Il gruppo ha scelto il portagioie: anelli e orecchini per **600 mo**, 100 a testa. Era la ricompensa di minor valore.",
-     "**Ezmerelda d'Avenir** non è al campo: ha rubato un cavallo al clan. Il gruppo ha risarcito il clan con **100 mo**."
+     "**Prima opzione:** dare il femore a **Padre Lucian**, come protezione e arma per salvare Vallaki. Resta da capire quanto potrebbe davvero aiutare la città.",
+     "**Seconda opzione:** **Iskandar** vorrebbe corromperlo con un rituale per ottenere un'arma più forte. Servirebbero almeno sette giorni e forse sacrifici umani; il risultato lo deciderebbe il caos.",
+     "**Decisione:** chi impugna il femore darà la sua risposta all'arrivo a Vallaki. Prima il gruppo vuole andare a cercare la stella."
     ]
-   },
-   {
-    "titolo": "L'attacco all'alba",
-    "testo": "Alle cinque del mattino il gruppo ha fatto comparire un'illusione di **Madame Eva** che fluttuava sul campo e un famiglio che sputava fuoco sui carri, per far ricadere la colpa sul clan rivale; Iskandar ha dato fuoco ad alcuni Vistani, uccidendone due o tre. Intanto Patrina ha incendiato le case degli elfi del crepuscolo e li ha uccisi quasi tutti. Luvash ha abbattuto il famiglio con un archibugio e i Vistani hanno dissolto l'illusione, senza scoprire il gruppo. Il gruppo si è unito a Luvash **fingendo di attaccare Patrina**, per darle il tempo di finire. Confuso da un incantesimo, Luvash ha ferito alla schiena Arrigal, che ha cercato di farlo rinsavire colpendolo con l'elsa della frusta infuocata."
-   },
-   {
-    "titolo": "Cacciati dal campo",
-    "testo": "Spazientiti dall'inettitudine del gruppo in battaglia, i Vistani lo hanno mandato via dall'accampamento. Più tardi il gruppo ha ritrovato Patrina, che nel frattempo aveva portato via **suo fratello** e **una Vistana**."
    }
   ]
  },
@@ -475,19 +543,21 @@
    "nota": "dal master",
    "voci": [
     "**Salvare Vallaki:** difendere la città dagli attacchi indicati nei documenti di Meredit (torri di guardia, cancello, chiesa, villa del barone, Torre Arcana), trovando più alleati o più potere. L'arcimago è stato avvisato ma per ora non interverrà.",
-    "**Van Richten:** trovarlo e parlarci, prima di decidere sull'offerta di Strahd. La pista è Ezmerelda d'Avenir, che non era al campo di Luvash.",
-    "**Fortezza del Drago d'Argento:** raggiungerla, a sud o a sud-ovest di Vallaki. È la fortezza della visione del frammento d'ambra.",
-    "**Frammento d'ambra:** secondo Patrina il Tempio d'Ambra vuole essere riaperto e il frammento può condurre ad altri frammenti. Il tempio nella neve resta sconosciuto.",
-    "**La stella di Hanzo:** un frammento è nella Foresta di Svalich, a 2-3 giorni da Vallaki; altri potrebbero prenderlo prima. Gli altri due sono a est e verso i Monti Ghakis, a un mese di viaggio.",
+    "**Van Richten:** trovarlo e parlarci, prima di decidere sull'offerta di Strahd. La pista è Ezmerelda d'Avenir.",
+    "**Argynvostholt:** finire l'assalto. Indebolire Sir Vladimir senza distruggerlo, così che Sir Godfrey possa parlargli; riportare al forte il teschio di Argynvost, che è nella chiesa del villaggio di Barovia.",
+    "**Secondo frammento d'ambra:** è ad Argynvostholt. Quando lo si trova, avvisare Patrina con la sua piuma. I frammenti sono tre e formano la chiave del Tempio d'Ambra.",
+    "**La stella di Hanzo:** è la prossima meta. Un frammento è nella Foresta di Svalich, a 2-3 giorni da Vallaki; gli altri due sono a est e verso i Monti Ghakis.",
     "**Alleati in città:** la famiglia Wachter riceve solo chi ha un nome e prestigio; entrare nella Torre Arcana darebbe più peso al gruppo."
    ]
   },
   {
    "titolo": "Missioni e piste",
    "voci": [
+    "**Femore di San Markovia:** decidere all'arrivo a Vallaki se darlo a Padre Lucian o lasciare che Iskandar lo corrompa con un rituale. La Santa ha ritirato il suo favore: ora è un'arma +0.",
+    "**Il quinto Vistano:** tornare al campo di Luvash entro 10 giorni dal 7/12 per riportarlo in vita. I Vistani aspettano Merrits e Kian.",
     "**Ossa di Sant'Andral:** Meredit le ha usate per creare il Cavaliere della Morte. Riportarle a Padre Lucian è ancora da fare.",
     "**Offerta di Strahd:** è ancora senza risposta. Le teste richieste sono quelle di Van Richten, del barone e di Padre Lucian, da consegnare entro il 30° giorno del calendario.",
-    "**Patrina Velikovna:** ora è alleata e ha promesso di svelare i segreti della valle. Il suo corpo si sta sgretolando.",
+    "**Patrina Velikovna:** ora è alleata, ha un nuovo corpo e ha promesso di svelare i segreti della valle.",
     "**Entrare nella Torre Arcana:** donazione di 500 mo o di un oggetto non comune, un garante e un test arcano.",
     "**Lupi mannari:** cacciarli nella foresta, 150 mo a testa. Nella Foresta di Svalich il nome di Emil Toranescu potrebbe evitare un loro attacco.",
     "**Spedizione mineraria:** scoprire cosa è successo all'ultima spedizione e come è stata distrutta. 1.500 mo."
@@ -497,14 +567,15 @@
    "titolo": "Da ricordare",
    "voci": [
     "**Iskandar:** è nato dalla maschera di Haidar nel corpo di un cittadino di Vallaki, di cui ha ucciso la famiglia. Serve Tharizdun e vuole uccidere il vampiro Kas.",
-    "**Vaelen:** si sta rigenerando; ora ha testa, collo, braccia e parte del petto.",
-    "**Clan di Luvash:** ha cacciato il gruppo dall'accampamento ed è ostile al clan di Madame Eva, a cui il gruppo ha cercato di dare la colpa dell'attacco.",
-    "**Bottino:** 600 mo in anelli e orecchini dal portagioie di Luvash, 100 a testa, da dividere.",
+    "**Vaelen:** si sta rigenerando; ora ha testa, collo, braccia e parte del petto. Nella divisione del bottino va contato anche lui.",
+    "**Bottino da dividere:** diamante nero da 5.000 mo e gemma elementale (evoca un elementale del gelo) da Patrina; 600 mo in anelli e orecchini dal portagioie di Luvash; una fiala di polvere di progenie.",
+    "**Il carro:** è nascosto sotto rami e foglie vicino al fiume Luna, dal lato del campo di Luvash.",
+    "**Viaggiare di notte:** le luci attirano i nosferatu.",
+    "**Clan di Luvash:** ha cacciato il gruppo, ma ora è grato a Merrits e Kian. È ostile al clan di Madame Eva.",
     "**Pergamene:** Invisibilità comprata per 300 mo e trascritta; una pergamena di quarto livello costa 1.700 mo da Victor.",
     "**Casa nel quartiere mercantile:** forgia, banco da orefice e laboratorio alchemico commissionati.",
     "**Victor:** farsi dare il cristallo della memoria e riavere la pergamena di Tempesta di fulmini. Non sa che è stato Strahd ad addormentarlo.",
     "**Teletrasporto:** sull'Isola Fantasma i cerchi per Vallaki e Barovia funzionano.",
-    "**Teschio del drago d'argento:** è ancora nella chiesa del villaggio di Barovia.",
     "**Acquisti:** la spada fiammeggiante del negozio della Torre costa 10.000 mo; sconto del 10% da verificare."
    ]
   }
