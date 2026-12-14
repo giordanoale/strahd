@@ -228,7 +228,7 @@
   [
    "13/12",
    "Il demilich chiede nove anime",
-   "Promette parte del suo potere a chi lo aiuterà a tornare intero"
+   "Vaelen accetta il patto in cambio di parte del suo potere"
   ],
   [
    "13/12",
@@ -247,7 +247,7 @@
   ],
   [
    "13/12",
-   "Il mercante di pellicce ucciso da un finto Rahadin",
+   "Iskandar uccide il mercante di pellicce travestito da Rahadin",
    "Primo di tre omicidi con testimone"
   ],
   [
@@ -422,7 +422,7 @@
    "Il mercante di pellicce",
    "Ricco mercante di Vallaki",
    "Neutrale",
-   "Ucciso di notte da un membro del gruppo travestito da Rahadin; la moglie è sopravvissuta come testimone"
+   "Ucciso di notte da Iskandar travestito da Rahadin; la moglie è sopravvissuta come testimone"
   ],
   [
    "Barone Vargas Vallakovich",
@@ -458,7 +458,7 @@
    "Il demilich",
    "Teschio levitante con gemme, nemico di Khazan",
    "Ambiguo",
-   "Chiede nove anime per tornare intero, in cambio di parte del suo potere"
+   "Ha fatto un patto con Vaelen: nove anime per tornare intero, in cambio di parte del suo potere"
   ],
   [
    "Sir Vladimir Horngaard",
@@ -556,7 +556,7 @@
   "capitoli": [
    {
     "titolo": "Il demilich",
-    "testo": "Con Mano magica il gruppo ha estratto un **demilich**: un teschio levitante con le gemme illuminate, che urlava contro Khazan. Ha chiesto a chi lo aveva ridestato di servirlo per recuperare la memoria e la forma completa, in cambio di parte del suo potere: vuole **nove anime**. Poi è tornato a riposare."
+    "testo": "Con Mano magica il gruppo ha estratto un **demilich**: un teschio levitante con le gemme illuminate, che urlava contro Khazan. Ha chiesto a chi lo aveva ridestato di servirlo per recuperare la memoria e la forma completa, in cambio di parte del suo potere: vuole **nove anime**. **Vaelen** ha accettato il patto. Poi il demilich è tornato a riposare."
    },
    {
     "titolo": "Il bodak",
@@ -586,7 +586,7 @@
    },
    {
     "titolo": "Il mercante di pellicce",
-    "testo": "Di notte un membro del gruppo ha pedinato un ricco mercante di pellicce fino a casa. Fallita una Suggestione, si è fatto passare per un suo conoscente, Joseph, ed è entrato. Poi ha preso l'aspetto di **Rahadin** e ha ucciso il mercante a colpi di pugnale davanti alla moglie, lasciandola viva come testimone. Il piano è compiere **tre omicidi**, lasciando ogni volta un testimone, travestito da Rahadin, da **Meredit** e da una donna mascherata legata a Strahd."
+    "testo": "Di notte **Iskandar** ha pedinato un ricco mercante di pellicce fino a casa. Fallita una Suggestione, si è fatto passare per un suo conoscente, Joseph, ed è entrato. Poi ha preso l'aspetto di **Rahadin** e ha ucciso il mercante a colpi di pugnale davanti alla moglie, lasciandola viva come testimone. Il piano è compiere **tre omicidi**, lasciando ogni volta un testimone, travestito da Rahadin, da **Meredit** e da una donna mascherata legata a Strahd."
    },
    {
     "titolo": "La statuetta e il diario",
@@ -644,8 +644,8 @@
   {
    "titolo": "Missioni e piste",
    "voci": [
-    "**Il demilich:** vuole nove anime in cambio di parte del suo potere. Il gruppo ne ha raccolta una nella rissa dei bassifondi.",
-    "**Gli omicidi con testimone:** il piano prevede altri due omicidi, travestiti da Meredit e da una donna mascherata legata a Strahd.",
+    "**Il demilich:** Vaelen gli deve nove anime, in cambio di parte del suo potere. Una piccola anima è stata raccolta nella rissa dei bassifondi.",
+    "**Gli omicidi di Iskandar:** il piano prevede altri due omicidi con testimone, travestito da Meredit e da una donna mascherata legata a Strahd.",
     "**L'Alba Perduta:** il diario di Padre Lucian parla di un tempio di cui non si conosce il luogo.",
     "**Ossa di Sant'Andral:** Meredit le ha usate per creare il Cavaliere della Morte. Riportarle a Padre Lucian è ancora da fare.",
     "**Offerta di Strahd:** è ancora senza risposta. Le teste richieste sono quelle di Van Richten, del barone e di Padre Lucian, da consegnare entro il 30° giorno del calendario.",
